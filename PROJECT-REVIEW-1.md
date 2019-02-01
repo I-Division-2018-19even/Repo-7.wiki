@@ -70,5 +70,5 @@ Design a semi automated rangoli drawing machine for rangoli competition which sh
 
 ## Problem definition version 1.3
 
-Design a semi automated rangoli drawing machine for rangoli competition which should have good mobility and the size of the machine should be as small as possible and it should be affordable. Machine must not consume more time to draw rangoli. It should be able to draw minimum 4 designs,the rangoli should be drawn with minimum 3 colors and the rangoli should occupy size of 2 feet,the machine should be easy to use and it should indicate the completion of rangoli drawing.
+Design a semi automated rangoli drawing machine for rangoli competition which should have good mobility and the size of the machine should be as small as possible and it should be affordable. Machine should draw minimum 4 designs by occupying size of 2 feet,without consuming more time.The rangoli should be drawn with minimum 3 colors and the machine should be easy to use and it should indicate the completion of rangoli drawing.
 
