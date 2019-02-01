@@ -87,8 +87,7 @@ A simple DC motor has a stationary set of magnets in the stator and an armature 
 https://en.wikipedia.org/wiki/DC_motor
 When armature windings are connected to a DC supply,current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets. When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets.  
 https://en.wikipedia.org/wiki/DC_motor
-![DCmotor](https://www.robotshop.com/en/12v-dc-motor-251rpm-encoder.html)
-
+![DCmotor](https://www.robotshop.com/media/catalog/product/cache/image/900x900/9df78eab33525d08d6e5fb8d27136e95/1/2/12v-dc-motor-251rpm-encoder_1.jpg)
 
 3.Servo Motor:
 Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. Servo motor can be rotated from 0 to 180 degree, but it can go up to 210 degree, depending on the manufacturing. This degree of rotation can be controlled by applying the Electrical Pulse of proper width, to its Control pin.  
