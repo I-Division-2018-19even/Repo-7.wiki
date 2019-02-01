@@ -25,6 +25,16 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 ## Basic survey and customer interaction
 sl.no |Observation and from Lit.survey|requirements|
 -----|-----------|-------|
-1.  |Based on the weight of the machine the storage capacity of rangoli |The machine should store max of 100 gms of rangoli|
-2. |Based on the cost of competing products in the market|cost of the machine should not exceed Rs.4000|
-3. |
+1.|Based on the weight of the machine the storage capacity of rangoli |The machine should store max of 100 gms of rangoli|
+2.|Based on the cost of competing products in the market|cost of the machine should not exceed Rs.4000||
+3.|Mobility of the machine is controlled | By the use of servo motors ||
+
+# List of design objectives:
+sl.no|objectives|
+-----|----------|
+1.|Automation|
+2.|Mobility|
+3.|speed|
+4.|cost|
+5.|size|
+
