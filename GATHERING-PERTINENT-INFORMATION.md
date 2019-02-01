@@ -13,19 +13,21 @@ Many researchers designed interactive drawing robots that can mimic the complexi
 Visual representation is an age old process where it is used for learning, teaching and expressing once mind or thinking to another person.  We can extend a very specific form of art i.e. Rangoli and scale it up to apply on any surface using machine particularly computer. 
 
 ## EXISTING SOLUTIONS TO THE PROBLEM:
-1. AUTOPEN:
+1. Autopen:
 This machine was designed by “John Isaac Hawkins” in 1803 which is very useful in duplicating signatures. An autopen or signing machine is a device used for the automatic signing of a signature or autograph. Many celebrities, politicians and public figures receive hundreds of letters a day, many of which request a personal reply; this leads to a situation in which either the individual must artificially reproduce their signature or heavily limit the number of recipients who receive a personal response.
     
 ![Fig.1.1.Autopen](https://geographicalimaginations.files.wordpress.com/2013/07/autopen.jpg)
 
    Fig.1.1. Autopen
 
-2. Arduino CNC drawing machine:
+
+2. Arduino CNC Drawing Machine:
 The system is designed to perform traditional painting (drawing rangoli) using open source framework with contemporary tools to create human drawing environment like situation.
 
 ![Fig.1.2. Arduino CNC drawing machine](http://www.eyejayinstruments.com/axidraw/photos/axidraw_v3_t.jpg)
 
    Fig.1.2. Arduino CNC drawing machine
+
 
 3. 3D Printing Machine:
 3D printing is any of various processes in which material is joined or solidified under computer control to create a three-dimensional object, with material being added together (such as liquid molecules or powder grains being fused together), typically layer by layer.
@@ -34,7 +36,15 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 
 Fig.1.3. 3D Printing Machine
 
-4. 
+
+4. Rangoli Drawing Machine:
+Rangoli drawing machine is used to draw rangoli on surfaces. It is used to reduce the human effort and draw fine rangoli designs as commanded by the user.
+
+![Fig.1.4. Rangoli Drawing Machine](https://i.ytimg.com/vi/pk3Up3YNx2M/maxresdefault.jpg)
+
+Fig.1.4. Rangoli Drawing Machine
+
+
 # COMPONENTS AND SUBCOMPONENTS 
 1. DC motors 
 2. Servo motor
