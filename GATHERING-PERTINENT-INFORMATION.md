@@ -1,4 +1,4 @@
-# GATHERING PERTINENT INFORMATION 
+## # GATHERING PERTINENT INFORMATION 
 
 ## INTRODUCTION:
  Rangoli is the root of most profound sense of being  through craftsmanship in India. 
@@ -187,7 +187,63 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 ![IRsensors](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
 
+## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT:
+ Steps to make the mechanical part of the machine:
+Below is the 3D cad Model of the cycloid mechanism.
 
+![Fig. 3D CAD Model](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
+
+Fig.3D CAD Model
+
+Fig.3D CAD Model
+
+Sketches:
+
+![Fig.Sketch1](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
+
+Fig.Sketch 1
+
+![Fig.Sketch2](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
+
+Fig.Sketch 2
+
+The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.
+
+![Fig.XY Plotter](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png)
+
+Fig.XY Plotter
+
+RAMBo Features
+Logic
+Arduino MEGA compatible Atmega2560 and Atmega32u2 processors are compatible with all RAMPS CLASS FIRMWARE 
+Crystals for both USB and MCU (timing accurate to 10ppm)
+4 Thermistor jacks
+All extra pins broken out on both processors (allows using the 32u2 for LUFA AVR programmer, etc.)
+2 channel SDRAMPS compatible SPI breakout
+Motor Drivers
+5 A4982 1/16th microstep motor drivers (A4984 1/8th prior to v1.1) (2 connectors on Z for Prusa Mendel and other dual Z printer designs)
+Digital Trimpot for stepper current control
+Current limit on driver IC VCC to prevent permanent latchup
+Microstep mode configured by MCU through firmware (no jumpers needed)
+Test points for driver control signals
+Step and Direction pins are on their own ports for synchronous movement capability
+Extra driver ports broke out for up to 3 additional drivers (some of the motor extension pins are shared with max endstop and a pin allocated for SPI-SS extensions)
+PWM DC outputs (Extruders, Fans, Etc.)
+6 outputs
+Low resistance MOSFETS for cool running
+Indicator led for each channel
+Power
+Three independent power rails for flexible input power configurations
+Heated Bed, 15A 12-24V (version earlier than 1.1 limted to 14A 16V due to fuse rating, see Rambo development for hacks)
+Extruders and fans, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
+Motors, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
+Built in SMPS for 5V generation
+
+![Fig.RAMBo Parts](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
+
+Fig.RAMBo Parts
+
+## CALCULATE COST ESTIMATION FOR THE EXISTING SOLUTION:
 
 sl.no|Components|Cost(Rs.)|
 -----|----------|-----|
@@ -200,6 +256,6 @@ sl.no|Components|Cost(Rs.)|
 7.|IR sensors|60|
 8.|Jumper Wires|90|
 9.|Microcontroller|67|
-
+  | | Total Cost | 1743 |
 
  
