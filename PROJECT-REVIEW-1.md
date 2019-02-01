@@ -16,7 +16,7 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 8.| How many colors of the rangoli should be included? | Minimum 3 colors | |
 9.| What is the maximum power that can be used by the machine? |  | |
 10.| What is the weight of the machine? | It should be maximum of 3##  kg | |
-11.| What kind of rangoli is expected at the end?(colored or white) | thin | Establish functions |
+11.| What kind of rangoli is expected at the end?(colored or white) | colored | Establish functions |
 12.| Do you need indicator to indicate the process of completion? | Yes | |
 13.| What are the other features expected in the machine? | It should be easy to use | |
 14.| What should be the role of the user? | He should be able to enter the rangoli design to the machine through code | |
@@ -70,4 +70,5 @@ Design a semi automated rangoli drawing machine for rangoli competition which sh
 
 ## Problem definition version 1.3
 
-Design a semi automated rangoli drawing machine for rangoli competition which should have good mobility and the size of the machine should be as small as possible and it should be affordable. Machine must not consume more time to draw rangoli. It should be able to draw minimum 4 designs,the rangoli should be drawn with minimum 3 colors and the rangoli should occupy size of 2 feet.
+Design a semi automated rangoli drawing machine for rangoli competition which should have good mobility and the size of the machine should be as small as possible and it should be affordable. Machine must not consume more time to draw rangoli. It should be able to draw minimum 4 designs,the rangoli should be drawn with minimum 3 colors and the rangoli should occupy size of 2 feet,the machine should be easy to use and it should indicate the completion of rangoli drawing.
+
