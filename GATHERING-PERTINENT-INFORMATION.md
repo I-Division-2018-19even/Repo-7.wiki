@@ -187,3 +187,17 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 ![IRsensors](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
 
+## sl.no|Components|Price|
+----|----|---|
+1.|Aurdino|930|
+2.|Stepper Motor|250|
+3.|Relay Module|140|
+4.|LED bulbs|20|
+5.|Servo motor|170|
+6.|Potentiometer|16|
+7.|IR sensors|60|
+8.|Jumper Wires|90|
+9.|Microcontroller|67|
+
+
+ 
