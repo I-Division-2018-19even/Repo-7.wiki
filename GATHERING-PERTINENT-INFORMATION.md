@@ -26,5 +26,4 @@ Visual representation is an age old process where it is used for learning, teach
 12. Jumper wires 
 
 Sl.no|components and subcomponents|Mechanism / working principle |links|
-
-------|---------------|--------|-------|------|
+-----|------------------------|--------|-------|------|
