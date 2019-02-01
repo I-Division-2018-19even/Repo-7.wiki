@@ -72,3 +72,11 @@ Sl.no | components and subcomponents | Mechanism or working principle | links |
 8.| LED Bulbs | Emits light when it is activated | ----- |
 9.| Potentiometer | The potential dropped across a segment of a wire of uniform cross-section carrying a constant current is directly proportional to its length | https://en.m.wikipedia.org/wiki/Potentiometer_(measuring_instrument) |
 10.| IR sensors | An IR sensor measures the heat of an object as well as detects the motion | https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ |
+
+# COMPONENTS
+### 1. Arduino :
+Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs and give outputs.(i/p: light on a sensor, a finger on a button and o/p:activating a motor, turning on an LED)
+https://www.arduino.cc/en/guide/introduction
+It is an open-source platform used for building electronics projects. It consists of both a physical programmable circuit board (often referred to as a micro controller) and a piece of software, or IDE (Integrated Development Environment) that runs on computer, used to write and upload computer code to the physical board.
+https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
+
