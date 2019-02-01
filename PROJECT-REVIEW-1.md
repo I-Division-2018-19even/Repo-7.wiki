@@ -21,7 +21,7 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 13.| What are the other features expected in the machine? | It should be easy to use | |
 14.| What should be the role of the user? | He should be able to enter the rangoli design to the machine through code | |
 15.| How color of rangoli should be changed(sensor or user)? |
-
+# 1.1 Identify client's objectives
 ## Basic survey and customer interaction
 sl.no |Observation and from Lit.survey|requirements|
 -----|-----------|-------|
@@ -37,4 +37,13 @@ sl.no|objectives|
 3.|speed|
 4.|cost|
 5.|size|
+
+# 1.2 Prioritize the identified design objectives
+objectives|Automation|Mobility of machine|Speed|Cost|Size|
+----------|-------|-------|-----|----|----|
+Automation|*|0|0|1|1|
+Mobility of machine |1|0|1|1|1|
+Speed|1|0|0|1|0|
+cost|0|0|0|0|0|
+size|0|0|1|1|0|
 
