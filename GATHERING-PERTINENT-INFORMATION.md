@@ -27,3 +27,5 @@ Visual representation is an age old process where it is used for learning, teach
 
 Sl.no|components and subcomponents|Mechanism / working principle |links|
 -----|----------------------------|------------------------------|-----|
+   |Electronics|Mechanical|Electronics|Mechanical|Links 
+
