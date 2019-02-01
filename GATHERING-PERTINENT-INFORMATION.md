@@ -9,7 +9,8 @@
 
 ## 3.TEAM NUMBER: 07
 
-## 1) Introduction: Rangoli is the root of most profound sense of being  through craftsmanship in India. 
+## INTRODUCTION:
+ Rangoli is the root of most profound sense of being  through craftsmanship in India. 
 Symmetry of the Rangoli brings unified consideration. Rangoli came into existence from two words Rang which means colour and Holi which implies festival of colours.
 
 A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically. Robots can be guided by an external control device or the control may be embedded within.
