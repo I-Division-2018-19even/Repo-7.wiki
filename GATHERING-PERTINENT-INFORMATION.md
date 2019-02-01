@@ -11,6 +11,13 @@ A robot is a machine—especially one programmable by a computer— capable of c
 Many researchers designed interactive drawing robots that can mimic the complexity and style of human modelling of Rangoli by applying Computer Aided Rangoli mechanism.
 
 Visual representation is an age old process where it is used for learning, teaching and expressing once mind or thinking to another person.  We can extend a very specific form of art i.e. Rangoli and scale it up to apply on any surface using machine particularly computer. 
+
+## EXISTING SOLUTIONS TO THE PROBLEM:
+1. AUTOPEN:
+This machine was designed by “John Isaac Hawkins” in 1803 which is very useful in duplicating signatures. An autopen or signing machine is a device used for the automatic signing of a signature or autograph. Many celebrities, politicians and public figures receive hundreds of letters a day, many of which request a personal reply; this leads to a situation in which either the individual must artificially reproduce their signature or heavily limit the number of recipients who receive a personal response.
+
+
+
 # COMPONENTS AND SUBCOMPONENTS 
 1. DC motors 
 2. Servo motor
