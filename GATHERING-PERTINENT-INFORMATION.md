@@ -80,3 +80,6 @@ https://www.arduino.cc/en/guide/introduction
 It is an open-source platform used for building electronics projects. It consists of both a physical programmable circuit board (often referred to as a micro controller) and a piece of software, or IDE (Integrated Development Environment) that runs on computer, used to write and upload computer code to the physical board.
 https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
 
+![[Arduino]](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)
+
+
