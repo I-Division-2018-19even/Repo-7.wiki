@@ -6,18 +6,18 @@
 
 Sl.No | Questions such as | Answers |This question helps the designer to|
 --|-----------------------|---------|-----------------------------------|
-1.| What type of mobilty of the machine is expected?| It should be able to move on any type of surface|Establish client's objectives|
-2.| How much can it cost? | The cost should be as much less as possibe| |
+1.| What type of mobility of the machine is expected?| It should be able to move on any type of surface|Establish client's objectives|
+2.| How much can it cost? | The cost should be as much less as possible| |
 3.| What should be the size of the machine? | As small as possible | |
 4.| What type of machine is expected(fully-automatic or semi-automatic)? |  |
-5.| What shoudl be the speed of the machine? | It should be as fast as possible | | 
+5.| What should be the speed of the machine? | It should be as fast as possible | | 
 6.| How many designs should it draw?| Minimum 4 designs |Identity constraints| 
 7.| What should be the size of the rangoli to be drawn by the machine? | 2 feet | |
-8.| How many colours of the rangoli should be included? | Minimum 3 colors | |
+8.| How many colors of the rangoli should be included? | Minimum 3 colors | |
 9.| What is the maximum power that can be used by the machine? | May be 3 Watt | |
-10.| What is the weight of the machine? | It should be maximum of 3kg | |
+10.| What is the weight of the machine? | It should be maximum of 3 kg | |
 11.| What kind of rangoli is expected at the end?(thin or thick) | Any | Establish functions |
-12.| Do you ned indicator to indicate the process of completion? | Yes | |
+12.| Do you need indicator to indicate the process of completion? | Yes | |
 13.| What are the other features expected in the machine? | It should be easy to use | |
 14.| What should be the role of the user? | He should be able to enter the rangoli design to the machine through code | |
-15.| 
+15.| How color of rangoli should be changed(sensor or user)? |
