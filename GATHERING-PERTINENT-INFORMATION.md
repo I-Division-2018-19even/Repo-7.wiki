@@ -187,6 +187,8 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 ![IRsensors](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
 
+
+
 sl.no|Components|Cost(Rs.)|
 -----|----------|-----|
 1.|Aurdino|930|
