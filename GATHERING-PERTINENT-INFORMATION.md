@@ -11,5 +11,17 @@ A robot is a machine—especially one programmable by a computer— capable of c
 Many researchers designed interactive drawing robots that can mimic the complexity and style of human modelling of Rangoli by applying Computer Aided Rangoli mechanism.
 
 Visual representation is an age old process where it is used for learning, teaching and expressing once mind or thinking to another person.  We can extend a very specific form of art i.e. Rangoli and scale it up to apply on any surface using machine particularly computer. 
-
+# COMPONENTS AND SUBCOMPONENTS 
+1. DC motors 
+2. Servo motor
+3. Stepper motor 
+4. Microcontroller
+5. IR sensors 
+6. LED bulbs 
+7. Arduino 
+8. Potentiometer
+9. Battery 
+10. Breadboards 
+11. Resistors 
+12. Jumper wires 
 
