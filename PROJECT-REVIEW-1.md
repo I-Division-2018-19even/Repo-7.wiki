@@ -39,10 +39,16 @@ sl.no|objectives|
 5.|size|
 
 # 1.2 Prioritize the identified design objectives
-objectives|Automation|Mobility of machine|Speed|Cost|Size|
-----------|-------|-------|-----|----|----|
-Automation|*|0|0|1|1|
-Mobility of machine |1|0|1|1|1|
-Speed|1|0|0|1|0|
-cost|0|0|0|0|0|
-size|0|0|1|1|0|
+objectives|Automation|Mobility of machine|Speed|Cost|Size|Score|
+----------|-------|-------|-----|----|----|---|
+Automation|***|0|0|1|1|2|
+Mobility of machine |1|***|1|1|1|4|
+Speed|1|0|***|1|0|2|
+cost|0|0|0|0|***|0|
+size|0|0|1|1|***|2|
+Rank the objectives in order of decreasing value of importance and the list is
+ 1.
+ 2.
+ 3.
+ 4.
+ 5.
