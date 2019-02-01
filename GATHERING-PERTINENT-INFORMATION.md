@@ -80,6 +80,44 @@ https://www.arduino.cc/en/guide/introduction
 It is an open-source platform used for building electronics projects. It consists of both a physical programmable circuit board (often referred to as a micro controller) and a piece of software, or IDE (Integrated Development Environment) that runs on computer, used to write and upload computer code to the physical board.
 https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
 
-![[Arduino]](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)
+![Arduino](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)
 
+### 2.DC Motor
+A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings have multiple turns around the core, and in large motors there can be several parallel current paths.The ends of the wire winding are connected to a commutator. 
+https://en.wikipedia.org/wiki/DC_motor
+When armature windings are connected to a DC supply,current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets. When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets.  
+https://en.wikipedia.org/wiki/DC_motor
 
+![DCmotor](https://www.robotshop.com/en/12v-dc-motor-251rpm-encoder.html)
+
+3.Servo Motor:
+Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. Servo motor can be rotated from 0 to 180 degree, but it can go up to 210 degree, depending on the manufacturing. This degree of rotation can be controlled by applying the Electrical Pulse of proper width, to its Control pin.  
+https://circuitdigest.com/article/servo-motor-basics 
+
+Circuit diagram of servo motor control using arduino.-
+
+ ![circuit](https://circuitdigest.com/sites/default/files/circuitdiagram_mic/servo-motor-control-using-arduino-uno.png)         
+
+### 4.Stepper Motor:
+Stepper motors work on the principle of electromagnetism. A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. 
+https://www.elprocus.com/stepper-motor-types-advantages-applications/
+
+![stepper](https://embedjournal.com/assets/posts/embedded/2013-07-21-stepper-motors-introduction-and-working-principle/stepper-motor.jpg)
+
+### 5. Microcontroller: 
+A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a small computer on a single integrated circuit.  A microcontroller can be considered a self-contained system with a processor, memory and peripherals and can be used as an embedded system.[25] The majority of microcontrollers in use today are embedded in other machinery, such as automobiles, telephones, appliances, and peripherals for computer systems.
+A micro-controller is a single integrated circuit, commonly with the following features:
+•	central processing unit – ranging from small and simple 4-bit processors to complex 32-bit or 64-bit processors
+•	volatile memory (RAM) for data storage
+•	ROM, EPROM, EEPROM or Flash memory for program and operating parameter storage
+•	discrete input and output bits, allowing control or detection of the logic state of an individual package pin
+•	serial input/output such as serial ports (UARTs)
+•	other serial communications interfaces like I²C, Serial Peripheral Interface and Controller Area Network for 
+        system interconnect
+•	peripherals such as timers, event counters, PWM generators, and watchdog
+•	clock generator – often an oscillator for a quartz timing crystal, resonator or RC circuit
+•	many include analog-to-digital converters, some include digital-to-analog converters
+•	in-circuit programming and in-circuit debugging support
+https://en.wikipedia.org/wiki/Microcontroller
+
+![8501Microcontroller](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
