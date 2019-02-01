@@ -15,9 +15,26 @@ Visual representation is an age old process where it is used for learning, teach
 ## EXISTING SOLUTIONS TO THE PROBLEM:
 1. AUTOPEN:
 This machine was designed by “John Isaac Hawkins” in 1803 which is very useful in duplicating signatures. An autopen or signing machine is a device used for the automatic signing of a signature or autograph. Many celebrities, politicians and public figures receive hundreds of letters a day, many of which request a personal reply; this leads to a situation in which either the individual must artificially reproduce their signature or heavily limit the number of recipients who receive a personal response.
+    
+![Fig.1.1.Autopen](https://geographicalimaginations.files.wordpress.com/2013/07/autopen.jpg)
 
+   Fig.1.1. Autopen
 
+2. Arduino CNC drawing machine:
+The system is designed to perform traditional painting (drawing rangoli) using open source framework with contemporary tools to create human drawing environment like situation.
 
+![Fig.1.2. Arduino CNC drawing machine](http://www.eyejayinstruments.com/axidraw/photos/axidraw_v3_t.jpg)
+
+   Fig.1.2. Arduino CNC drawing machine
+
+3. 3D Printing Machine:
+3D printing is any of various processes in which material is joined or solidified under computer control to create a three-dimensional object, with material being added together (such as liquid molecules or powder grains being fused together), typically layer by layer.
+
+![fig.1.3.3D printing machine](https://www.3dhubs.com/s3fs-public/styles/printer_main_picture/public/form-2-printer-three-quarters-hart1.jpg?itok=evETzP4p)
+
+Fig.1.3. 3D Printing Machine
+
+4. 
 # COMPONENTS AND SUBCOMPONENTS 
 1. DC motors 
 2. Servo motor
@@ -45,4 +62,3 @@ Sl.no | components and subcomponents | Mechanism or working principle | links |
 8.| LED Bulbs | Emits light when it is activated | ----- |
 9.| Potentiometer | The potential dropped across a segment of a wire of uniform cross-section carrying a constant current is directly proportional to its length | https://en.m.wikipedia.org/wiki/Potentiometer_(measuring_instrument) |
 10.| IR sensors | An IR sensor measures the heat of an object as well as detects the motion | https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ |
-
