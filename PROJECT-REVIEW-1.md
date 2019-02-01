@@ -16,8 +16,15 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 8.| How many colors of the rangoli should be included? | Minimum 3 colors | |
 9.| What is the maximum power that can be used by the machine? | May be 3 Watt | |
 10.| What is the weight of the machine? | It should be maximum of 3 kg | |
-11.| What kind of rangoli is expected at the end?(thin or thick) | Any | Establish functions |
+11.| What kind of rangoli is expected at the end?(colored or white) | thin | Establish functions |
 12.| Do you need indicator to indicate the process of completion? | Yes | |
 13.| What are the other features expected in the machine? | It should be easy to use | |
 14.| What should be the role of the user? | He should be able to enter the rangoli design to the machine through code | |
 15.| How color of rangoli should be changed(sensor or user)? |
+
+## Basic survey and customer interaction
+sl.no |Observation and from Lit.survey|requirements|
+-----|-----------|-------|
+1.  |Based on the weight of the machine the storage capacity of rangoli |The machine should store max of 100 gms of rangoli|
+2. |Based on the cost of competing products in the market|cost of the machine should not exceed Rs.4000|
+3. |
