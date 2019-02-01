@@ -1,13 +1,4 @@
-# GATHERING PERTINENT INFORMATION
-## 1.NAME OF TEAM MEMBERS:
-* ARPITA MATTIHAL
-* GANGARAM LAMANI
-* APEKSHA JOSHI
-* BASWARAJ GHALI
-
-## 2.NEED STATEMENT: Rangoli Drawing Machine
-
-## 3.TEAM NUMBER: 07
+# GATHERING PERTINENT INFORMATION 
 
 ## INTRODUCTION:
  Rangoli is the root of most profound sense of being  through craftsmanship in India. 
