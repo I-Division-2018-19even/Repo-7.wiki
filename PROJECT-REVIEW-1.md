@@ -6,7 +6,6 @@
 
 Sl.No | Questions such as | This question elps the designer to|
 --|-----------------------|-----------------------------------|
-
 1.| How should be the movement of the machine| Establish client's objectives|
 --| -----------------------------------------|------------------------------|
 
