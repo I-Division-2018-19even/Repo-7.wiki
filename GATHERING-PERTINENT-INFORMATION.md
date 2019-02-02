@@ -1,4 +1,4 @@
-## # GATHERING PERTINENT INFORMATION 
+##  GATHERING PERTINENT INFORMATION 
 
 ## INTRODUCTION:
  Rangoli is the root of most profound sense of being  through craftsmanship in India. 
