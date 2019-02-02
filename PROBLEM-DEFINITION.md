@@ -47,8 +47,11 @@ Multicolored|0|0|0|***|0|
 Rank the objectives in order of decreasing value of importance and the list is
 
  1.Mobility of machine
+
  2.Precision
+
  3.Automation
+
  4.Multicolored
 
 ## Problem definition version 1.1
@@ -63,9 +66,9 @@ Design a fully automated rangoli drawing machine for rangoli competition which s
 
 ## Problem definition version 1.2
 
-Design an automated rangoli drawing machine of maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 feet.
+Design a fully automated rangoli drawing machine of maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 feet.
 
 ## Problem definition version 1.3
 
-Design an automated rangoli drawing machine of maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet. The rangoli design should be given by the user and the rangoli design at the end should be precised and multicolored. The machine must indicate the completion of rangoli drawing and it should be easy to use.
+Design a fully automated rangoli drawing machine of maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet. The rangoli design should be given by the user and the rangoli design at the end should be precised and multicolored. The machine must indicate the completion of rangoli drawing and it should be easy to use.
 
