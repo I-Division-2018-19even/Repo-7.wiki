@@ -81,9 +81,6 @@ https://www.instructables.com/id/DFRobot-Turtle-Robot/
 
 ### 4. Rangoli Bot
 The bot here takes image as a input and draws on the arena with rangoli, a GPS system is attached to it with overhead camera which will guide the bot to align properly. The entire system is built with open source coding.
-
-
-
 https://youtu.be/W8Rcg6lYPcU
 
 ### 5. Rangoli making robot
@@ -110,8 +107,6 @@ The source code includes two parts: Arduino code and web user interface code. Th
 https://create.arduino.cc/projecthub/iot_lover/arduino-drawing-via-web-using-step-motor-controller-cb5f33?ref=search&ref_id=rangoli%20drawing%20robot&offset=35
 
 https://youtu.be/5lK5fJWGqd0
-
-
 
 # COMPONENTS AND SUBCOMPONENTS 
 1. DC motors 
@@ -142,7 +137,7 @@ Sl.no | components and subcomponents | Mechanism or working principle | links |
 10.| IR sensors | An IR sensor measures the heat of an object as well as detects the motion | https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ |
 
 # COMPONENTS
-### 1. Arduino :
+## 1. Arduino :
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs and give outputs.(i/p: light on a sensor, a finger on a button and o/p:activating a motor, turning on an LED)
 https://www.arduino.cc/en/guide/introduction
 It is an open-source platform used for building electronics projects. It consists of both a physical programmable circuit board (often referred to as a micro controller) and a piece of software, or IDE (Integrated Development Environment) that runs on computer, used to write and upload computer code to the physical board.
@@ -152,7 +147,7 @@ https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
             
                                  Fig [A]. Arduino
 
-### 2.DC Motor
+## 2.DC Motor
 A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings have multiple turns around the core, and in large motors there can be several parallel current paths.The ends of the wire winding are connected to a commutator. 
 https://en.wikipedia.org/wiki/DC_motor
 When armature windings are connected to a DC supply,current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets. When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets.  
@@ -160,17 +155,17 @@ https://en.wikipedia.org/wiki/DC_motor
 ![DCmotor](https://www.robotshop.com/media/catalog/product/cache/image/900x900/9df78eab33525d08d6e5fb8d27136e95/1/2/12v-dc-motor-251rpm-encoder_1.jpg)
                                   Fig [B].DC motor 
 
-3.Servo Motor:
+## 3.Servo Motor:
 Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. Servo motor can be rotated from 0 to 180 degree, but it can go up to 210 degree, depending on the manufacturing. This degree of rotation can be controlled by applying the Electrical Pulse of proper width, to its Control pin.  
 https://circuitdigest.com/article/servo-motor-basics 
 
-Circuit diagram of servo motor control using arduino.-
+         ### Circuit diagram of servo motor control using arduino.-
 
  ![circuit](https://circuitdigest.com/sites/default/files/circuitdiagram_mic/servo-motor-control-using-arduino-uno.png) 
 
-                                            Fig[C].Circuit diagram.
+                                      
 
-### 4.Stepper Motor:
+## 4.Stepper Motor:
 Stepper motors work on the principle of electromagnetism. A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. 
 https://www.elprocus.com/stepper-motor-types-advantages-applications/
 
@@ -178,7 +173,7 @@ https://www.elprocus.com/stepper-motor-types-advantages-applications/
                           Fig[D].Stepper motor
 
 
-### 5. Microcontroller: 
+## 5. Microcontroller: 
 A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a small computer on a single integrated circuit.  A microcontroller can be considered a self-contained system with a processor, memory and peripherals and can be used as an embedded system.[25] The majority of microcontrollers in use today are embedded in other machinery, such as automobiles, telephones, appliances, and peripherals for computer systems.
 A micro-controller is a single integrated circuit, commonly with the following features:
 •	central processing unit – ranging from small and simple 4-bit processors to complex 32-bit or 64-bit processors
@@ -198,7 +193,7 @@ https://en.wikipedia.org/wiki/Microcontroller
 
                               Fig[E].8501 Microcontroller
 
-### 6.IR sensors: 
+## 6.IR sensors: 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
 https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
@@ -206,30 +201,29 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
                              Fig[F].IR sensors
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT:
- Steps to make the mechanical part of the machine:
-Below is the 3D cad Model of the cycloid mechanism.
+
+### Steps to make the mechanical part of the machine:
+     Below is the 3D cad Model of the cycloid mechanism.
 
 ![Fig. 3D CAD Model](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
 
 Fig.3D CAD Model
 
-Fig.3D CAD Model
-
-Sketches:
+SKETCHES:
 
 ![Fig.Sketch1](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
 
-Fig.Sketch 1
+                                           Fig.Sketch 1
 
 ![Fig.Sketch2](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
 
-Fig.Sketch 2
+                                            Fig.Sketch 2
 
 The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.
 
 ![Fig.XY Plotter](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png)
 
-Fig.XY Plotter
+                                             Fig.XY Plotter
 
 RAMBo Features
 Logic
