@@ -273,16 +273,7 @@ sl.no|Components|Cost(Rs.)|
 9.|Microcontroller|67|
   | | Total Cost | 1743 |
 
- ### References 
-        Fig 1.1 Autopen (https://geographicalimaginations.files.wordpress.com/2013/07/autopen.jpg)
-        Fig.1.2 Arduino CNC drawing machine (http://www.eyejayinstruments.com/axidraw/photos/axidraw_v3_t.jpg)
-        fig.1.3 3D printing machine (https://www.3dhubs.com/s3fs-public/styles/printer_main_picture/public/form-2- 
-                                         printer-three-quarters-hart1.jpg?itok=evETzP4p)
-        Fig.1.4 Rangoli Drawing Machine  (https://i.ytimg.com/vi/pk3Up3YNx2M/maxresdefault.jpg)
-        Fig 1.5 CNC plotter (https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg? 
-                            auto=webp&width=909&crop=3:2)
-
-                                     
+                                    
 
 
  
