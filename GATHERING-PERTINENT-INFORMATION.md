@@ -149,6 +149,8 @@ It is an open-source platform used for building electronics projects. It consist
 https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
 
 ![Arduino](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)
+            
+                                 Fig [A]. Arduino
 
 ### 2.DC Motor
 A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings have multiple turns around the core, and in large motors there can be several parallel current paths.The ends of the wire winding are connected to a commutator. 
@@ -156,6 +158,7 @@ https://en.wikipedia.org/wiki/DC_motor
 When armature windings are connected to a DC supply,current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets. When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets.  
 https://en.wikipedia.org/wiki/DC_motor
 ![DCmotor](https://www.robotshop.com/media/catalog/product/cache/image/900x900/9df78eab33525d08d6e5fb8d27136e95/1/2/12v-dc-motor-251rpm-encoder_1.jpg)
+                                  Fig [B].DC motor 
 
 3.Servo Motor:
 Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. Servo motor can be rotated from 0 to 180 degree, but it can go up to 210 degree, depending on the manufacturing. This degree of rotation can be controlled by applying the Electrical Pulse of proper width, to its Control pin.  
@@ -163,13 +166,17 @@ https://circuitdigest.com/article/servo-motor-basics
 
 Circuit diagram of servo motor control using arduino.-
 
- ![circuit](https://circuitdigest.com/sites/default/files/circuitdiagram_mic/servo-motor-control-using-arduino-uno.png)         
+ ![circuit](https://circuitdigest.com/sites/default/files/circuitdiagram_mic/servo-motor-control-using-arduino-uno.png) 
+
+                                            Fig[C].Circuit diagram.
 
 ### 4.Stepper Motor:
 Stepper motors work on the principle of electromagnetism. A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. 
 https://www.elprocus.com/stepper-motor-types-advantages-applications/
 
 ![stepper](https://embedjournal.com/assets/posts/embedded/2013-07-21-stepper-motors-introduction-and-working-principle/stepper-motor.jpg)
+                          Fig[D].Stepper motor
+
 
 ### 5. Microcontroller: 
 A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a small computer on a single integrated circuit.  A microcontroller can be considered a self-contained system with a processor, memory and peripherals and can be used as an embedded system.[25] The majority of microcontrollers in use today are embedded in other machinery, such as automobiles, telephones, appliances, and peripherals for computer systems.
@@ -189,11 +196,14 @@ https://en.wikipedia.org/wiki/Microcontroller
 
 ![8501Microcontroller](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
 
-### IR sensors: 
+                              Fig[E].8501 Microcontroller
+
+### 6.IR sensors: 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
 https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 ![IRsensors](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
+                             Fig[F].IR sensors
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT:
  Steps to make the mechanical part of the machine:
