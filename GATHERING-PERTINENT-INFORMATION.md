@@ -170,6 +170,7 @@ Stepper motors work on the principle of electromagnetism. A stepper motor is an 
 https://www.elprocus.com/stepper-motor-types-advantages-applications/
 
 ![stepper](https://embedjournal.com/assets/posts/embedded/2013-07-21-stepper-motors-introduction-and-working-principle/stepper-motor.jpg)
+
                           Fig[D].Stepper motor
 
 
@@ -198,6 +199,7 @@ An infrared sensor is an electronic device, that emits in order to sense some as
 https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 ![IRsensors](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
+
                              Fig[F].IR sensors
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT:
