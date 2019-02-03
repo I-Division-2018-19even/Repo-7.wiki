@@ -18,7 +18,7 @@ This machine was designed by “John Isaac Hawkins” in 1803 which is very usef
     
 ![Fig.1.1.Autopen](https://geographicalimaginations.files.wordpress.com/2013/07/autopen.jpg)
 
-   Fig.1.1. Autopen
+                                   Fig.1.1. Autopen
 
 
 2. Arduino CNC Drawing Machine:
@@ -26,7 +26,7 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 
 ![Fig.1.2. Arduino CNC drawing machine](http://www.eyejayinstruments.com/axidraw/photos/axidraw_v3_t.jpg)
 
-   Fig.1.2. Arduino CNC drawing machine
+                                  Fig.1.2. Arduino CNC drawing machine
 
 
 3. 3D Printing Machine:
@@ -34,7 +34,7 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 
 ![fig.1.3.3D printing machine](https://www.3dhubs.com/s3fs-public/styles/printer_main_picture/public/form-2-printer-three-quarters-hart1.jpg?itok=evETzP4p)
 
-         Fig.1.3. 3D Printing Machine
+                                        Fig.1.3. 3D Printing Machine
 
 
 4. Rangoli Drawing Machine:
@@ -42,14 +42,15 @@ Rangoli drawing machine is used to draw rangoli on surfaces. It is used to reduc
 
 ![Fig.1.4. Rangoli Drawing Machine](https://i.ytimg.com/vi/pk3Up3YNx2M/maxresdefault.jpg)
 
-            Fig.1.4. Rangoli Drawing Machine
+                                          Fig.1.4. Rangoli Drawing Machine
 
 ## DIY PROJECTS
 
 ###  1.DIY Arduino CNC Drawing Machine
 
 ![Fig 1.5](https://cdn.instructables.com/FZH/ZHPL/JDCBTVRG/FZHZHPLJDCBTVRG.LARGE.jpg?auto=webp&width=909&crop=3:2)
-                  Fig.1.5 CNC plotter
+
+                                      Fig.1.5 CNC plotter
 
 This is an Arduino CNC plotter made from old DVD writers. It involves various from making the pieces of frame to uploading CNC code 
 The components used in making this machine are
@@ -70,7 +71,8 @@ https://youtu.be/Laz_4UWLW6Q
 
 ### 3.Arduino Drawing Robot
 ![fig 1.6](https://cdn.instructables.com/FKM/V3NW/JIOU9KC3/FKMV3NWJIOU9KC3.LARGE.jpg?auto=webp)
-             Fig 1.6 Arduino drawing robot 
+
+                                      Fig 1.6 Arduino drawing robot 
 
  The goals of this project include easy to build, easy to program, low cost. The electronics components include Arduino, geared V stepper, Darlington driver, half size breadboard, male-male jumpers, micro servo and some parts. The hardware components include O-ring, caster bearing, flat head screw. The mechanical components are ball bearing caster, chassis, wheels, stepper bracket, pen holder, pen collar. [6]
 This robot uses Arduino software. 
@@ -86,8 +88,9 @@ https://youtu.be/W8Rcg6lYPcU
 
 ### 5. Rangoli making robot
 ![fig 1.7](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpgfig)
-                  Fig 1.7 Rangoli making robot
- 
+
+                                      Fig 1.7 Rangoli making robot
+   
 This is a rangoli making robot which draws rangoli on the floor. The list of components used are Arduino uno, H-bridge L298,2200mAh battery, caster wheel, robot mount,2 dc motors,1 servo motor and wheels.
 
 http://iedprojects2015.blogspot.com/2015/03/rangoli-making-robot.html
@@ -98,7 +101,8 @@ https://www.youtube.com/watch?v=f0ASGn7V-E8
 
 ### 6. Arduino-drawing via web using x-y plotter
 ![fig 1.8](https://hackster.imgix.net/uploads/attachments/702805/cover_rmXEMaP3ry.PNG?auto=compress%2Cformat&w=900&h=675&fit=min)
-                  Fig 1.8 
+
+                                      Fig 1.8 
 
 This is a drawing machine, when drawing on a web, the drawing will be sent to x-y plotter to re-draw it on bigger screen. When a finger touches to the drawing area in webpage, the x-y coordinate of touching point is sent to Arduino. After scaling the coordinate, Arduino will move two step motors to locate the pen to that coordinate. During moving period, Arduino continuously send trajectory of the pen to web app, the web app draw the trajectory on the canvas.
 The source code includes two parts: Arduino code and web user interface code. The components used are Arduino UNO and Genuino UNO, PHPoC WIFI shield 2 for Arduino, PHPoC stepper motor controller, and make block x-y plotter.
