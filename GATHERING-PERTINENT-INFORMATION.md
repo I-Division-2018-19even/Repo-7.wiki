@@ -153,6 +153,7 @@ https://en.wikipedia.org/wiki/DC_motor
 When armature windings are connected to a DC supply,current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets. When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets.  
 https://en.wikipedia.org/wiki/DC_motor
 ![DCmotor](https://www.robotshop.com/media/catalog/product/cache/image/900x900/9df78eab33525d08d6e5fb8d27136e95/1/2/12v-dc-motor-251rpm-encoder_1.jpg)
+
                                   Fig [B].DC motor 
 
 ## 3.Servo Motor:
