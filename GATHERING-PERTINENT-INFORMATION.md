@@ -2,19 +2,19 @@
 
 ## INTRODUCTION:
 Rangoli is the root of most profound sense of being  through craftsmanship in India. 
-Symmetry of the Rangoli brings unified consideration. Rangoli came into existence from two words Rang which means colour and Holi which implies festival of colours.
+Symmetry of the Rangoli brings unified consideration. Rangoli came into existence from two words Rang which means colour and Holi which implies festival of colours. [1]
 
-A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically. Robots can be guided by an external control device or the control may be embedded within.
+A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically. Robots can be guided by an external control device or the control may be embedded within.[2]
 
  Recent generations of robots has even more resemble to humans like drawing and artistic capacities as a hand drawn painting.
 
 Many researchers designed interactive drawing robots that can mimic the complexity and style of human modelling of Rangoli by applying Computer Aided Rangoli mechanism.
 
-Visual representation is an age old process where it is used for learning, teaching and expressing once mind or thinking to another person.  We can extend a very specific form of art i.e. Rangoli and scale it up to apply on any surface using machine particularly computer. 
+Visual representation is an age old process where it is used for learning, teaching and expressing once mind or thinking to another person.  We can extend a very specific form of art i.e. Rangoli and scale it up to apply on any surface using machine particularly computer. [4]
 
 ## EXISTING SOLUTIONS TO THE PROBLEM:
 1. Autopen:
-This machine was designed by “John Isaac Hawkins” in 1803 which is very useful in duplicating signatures. An autopen or signing machine is a device used for the automatic signing of a signature or autograph. Many celebrities, politicians and public figures receive hundreds of letters a day, many of which request a personal reply; this leads to a situation in which either the individual must artificially reproduce their signature or heavily limit the number of recipients who receive a personal response.
+This machine was designed by “John Isaac Hawkins” in 1803 which is very useful in duplicating signatures. An autopen or signing machine is a device used for the automatic signing of a signature or autograph. Many celebrities, politicians and public figures receive hundreds of letters a day, many of which request a personal reply; this leads to a situation in which either the individual must artificially reproduce their signature or heavily limit the number of recipients who receive a personal response. [5]
     
 ![Fig.1.1.Autopen](https://geographicalimaginations.files.wordpress.com/2013/07/autopen.jpg)
 
@@ -22,7 +22,7 @@ This machine was designed by “John Isaac Hawkins” in 1803 which is very usef
 
 
 2. Arduino CNC Drawing Machine:
-The system is designed to perform traditional painting (drawing rangoli) using open source framework with contemporary tools to create human drawing environment like situation.
+The system is designed to perform traditional painting (drawing rangoli) using open source framework with contemporary tools to create human drawing environment like situation. [6]
 
 ![Fig.1.2. Arduino CNC drawing machine](http://www.eyejayinstruments.com/axidraw/photos/axidraw_v3_t.jpg)
 
@@ -30,7 +30,7 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 
 
 3. 3D Printing Machine:
-3D printing is any of various processes in which material is joined or solidified under computer control to create a three-dimensional object, with material being added together (such as liquid molecules or powder grains being fused together), typically layer by layer.
+3D printing is any of various processes in which material is joined or solidified under computer control to create a three-dimensional object, with material being added together (such as liquid molecules or powder grains being fused together), typically layer by layer.[7]
 
 ![fig.1.3.3D printing machine](https://www.3dhubs.com/s3fs-public/styles/printer_main_picture/public/form-2-printer-three-quarters-hart1.jpg?itok=evETzP4p)
 
@@ -38,7 +38,7 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 
 
 4. Rangoli Drawing Machine:
-Rangoli drawing machine is used to draw rangoli on surfaces. It is used to reduce the human effort and draw fine rangoli designs as commanded by the user.
+Rangoli drawing machine is used to draw rangoli on surfaces. It is used to reduce the human effort and draw fine rangoli designs as commanded by the user.[8]
 
 ![Fig.1.4. Rangoli Drawing Machine](https://i.ytimg.com/vi/pk3Up3YNx2M/maxresdefault.jpg)
 
@@ -222,7 +222,7 @@ SKETCHES:
 
                                             Sketch 2
 
-The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.
+The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.[9][10]
 
 ![Fig.XY Plotter](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png)
 
@@ -252,7 +252,7 @@ Three independent power rails for flexible input power configurations
 Heated Bed, 15A 12-24V (version earlier than 1.1 limted to 14A 16V due to fuse rating, see Rambo development for hacks)
 Extruders and fans, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
 Motors, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
-Built in SMPS for 5V generation
+Built in SMPS for 5V generation. [11]
 
 ![Fig.RAMBo Parts](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
 
@@ -273,7 +273,18 @@ sl.no|Components|Cost(Rs.)|
 9.|Microcontroller|67|
   | | Total Cost | 1743 |
 
-                                    
+## REFERENCES:
+[5]https://en.m.wikipedia.org/wiki/Autopen
 
+[6]https://www.researchgate.net/publication/286451406_Smart_Structure_for_Automated_Rangoli
 
- 
+[7]https://en.m.wikipedia.org/wiki/3D_printing
+
+[8]http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html 
+
+[9]https://youtu.be/pk3Up3YNx2M
+
+[10]https://youtu.be/FGYeNkKrIi4
+
+[11]http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
+
