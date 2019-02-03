@@ -1,7 +1,7 @@
 ##  GATHERING PERTINENT INFORMATION 
 
 ## INTRODUCTION:
- Rangoli is the root of most profound sense of being  through craftsmanship in India. 
+Rangoli is the root of most profound sense of being  through craftsmanship in India. 
 Symmetry of the Rangoli brings unified consideration. Rangoli came into existence from two words Rang which means colour and Holi which implies festival of colours.
 
 A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically. Robots can be guided by an external control device or the control may be embedded within.
@@ -145,7 +145,7 @@ https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
 
 ![Arduino](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)
             
-                                 Fig [A]. Arduino
+                                           Fig [A]. Arduino
 
 ## 2.DC Motor
 A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings have multiple turns around the core, and in large motors there can be several parallel current paths.The ends of the wire winding are connected to a commutator. 
@@ -154,7 +154,7 @@ When armature windings are connected to a DC supply,current sets up in the windi
 https://en.wikipedia.org/wiki/DC_motor
 ![DCmotor](https://www.robotshop.com/media/catalog/product/cache/image/900x900/9df78eab33525d08d6e5fb8d27136e95/1/2/12v-dc-motor-251rpm-encoder_1.jpg)
 
-                                  Fig [B].DC motor 
+                                         Fig [B].DC motor 
 
 ## 3.Servo Motor:
 Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. Servo motor can be rotated from 0 to 180 degree, but it can go up to 210 degree, depending on the manufacturing. This degree of rotation can be controlled by applying the Electrical Pulse of proper width, to its Control pin.  
@@ -172,7 +172,7 @@ https://www.elprocus.com/stepper-motor-types-advantages-applications/
 
 ![stepper](https://embedjournal.com/assets/posts/embedded/2013-07-21-stepper-motors-introduction-and-working-principle/stepper-motor.jpg)
 
-                          Fig[D].Stepper motor
+                                              Fig[D].Stepper motor
 
 
 ## 5. Microcontroller: 
@@ -193,7 +193,7 @@ https://en.wikipedia.org/wiki/Microcontroller
 
 ![8501Microcontroller](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
 
-                              Fig[E].8501 Microcontroller
+                                      Fig[E].8501 Microcontroller
 
 ## 6.IR sensors: 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
@@ -201,26 +201,26 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 ![IRsensors](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
 
-                             Fig[F].IR sensors
+                                        Fig[F].IR sensors
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT:
 
 ### Steps to make the mechanical part of the machine:
      Below is the 3D cad Model of the cycloid mechanism.
 
-![Fig. 3D CAD Model](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
+![Fig.3D CAD Model](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
 
-Fig.3D CAD Model
+                                          Fig.3D CAD Model
 
 SKETCHES:
 
-![Fig.Sketch1](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
+![Sketch1](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
 
-                                           Fig.Sketch 1
+                                            Sketch 1
 
-![Fig.Sketch2](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
+![Sketch2](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
 
-                                            Fig.Sketch 2
+                                            Sketch 2
 
 The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.
 
