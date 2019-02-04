@@ -20,7 +20,7 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 13.| What are the other features expected in the machine? | It should be easy to use and the rangoli drawn at the end should be precise | |
 14.| What should be the role of the user? | The user should enter the rangoli design | |
 15.| How color of rangoli is changed(by sensor or user)? | By user | |
-# 1.1 Identify client's objectives
+
 ## Basic survey and customer interaction
 sl.no |Observation and from Lit.survey|requirements|
 -----|-----------|-------|
@@ -28,7 +28,8 @@ sl.no |Observation and from Lit.survey|requirements|
 2.|Based on the cost of competing products in the market|cost of the machine should not exceed Rs.4000||
 3.|Mobility of the machine is controlled | By the use of servo motors ||
 
-# List of design objectives:
+### Identifying clients objectives 
+
 sl.no|objectives|
 -----|----------|
 1.|Automation|
@@ -37,6 +38,7 @@ sl.no|objectives|
 4.|Multicolored|
 
 # 1.2 Prioritize the identified design objectives
+
 objectives|Automation|Mobility of machine|Precision|Multicolored|Score|
 ----------|-------|-------|-----|----|----|
 Automation|***|0|0|1|1|
@@ -59,6 +61,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 Design a fully automated rangoli drawing machine for rangoli competition which should have good mobility to move on plane surface. It should draw multicolored rangoli. The rangoli drawn should be precise.
 
 ### 1.3 Identify constraints
+
 1. 4 designs
 2. Minimum 3 colors
 3. Size of the rangoli - 2 feet
@@ -68,7 +71,7 @@ Design a fully automated rangoli drawing machine for rangoli competition which s
 
 Design a fully automated rangoli drawing machine of maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 feet.
 
-### Identify Functions 
+### 1.4 Identify Functions 
     * user friendly
     * Indication of process 
       completion
