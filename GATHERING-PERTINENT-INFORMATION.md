@@ -58,18 +58,14 @@ Rangoli drawing machine is used to draw rangoli on surfaces. It is used to reduc
 
 This is an Arduino CNC plotter made from old DVD writers. It involves various steps from making the pieces of frame to uploading CNC code 
 The components used in making this machine are
-DVD writer (2x), Arduino Nano, L293D Motor Driver IC (2x), IC Base (2x), Micro Old Servo Motor, PCB Board, Male and Female Header Pin, Barrel Socket, Acrylic Sheet 3mm.
-
-https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
+DVD writer (2x), Arduino Nano, L293D Motor Driver IC (2x), IC Base (2x), Micro Old Servo Motor, PCB Board, Male and Female Header Pin, Barrel Socket, Acrylic Sheet 3mm.[5]
 
 https://youtu.be/SLtb2R89Vgw
 
 ### 2.Drawing robot
 This is a drawing robot which gives sufficient exposure to Arduino, matlab coding and mechanics. The bot is basic 2DOF arm with pen manipulator this involves application of inverse kinematics and canny edge detection.
 MECHCNICAL COMPONENTS=nuts, bolts, pen holder,2X caster wheels.
-ELECTRICAL COMPONENTS=PCB, power supply (5V adapter with 2A current),USB  cable, servo motors.
-
-https://www.instructables.com/id/Drawing-Robot/
+ELECTRICAL COMPONENTS=PCB, power supply (5V adapter with 2A current),USB  cable, servo motors.[6]
 
 https://youtu.be/Laz_4UWLW6Q
 
@@ -79,7 +75,7 @@ https://youtu.be/Laz_4UWLW6Q
                                       Fig 1.6 Arduino drawing robot 
 
  The goals of this project include easy to build, easy to program, low cost. The electronics components include Arduino, geared V stepper, Darlington driver, half size breadboard, male-male jumpers, micro servo and some parts. The hardware components include O-ring, caster bearing, flat head screw. The mechanical components are ball bearing caster, chassis, wheels, stepper bracket, pen holder, pen collar.
-This robot uses Arduino software. 
+This robot uses Arduino software. [7]
 
 https://www.instructables.com/id/DFRobot-Turtle-Robot/
 
@@ -92,9 +88,7 @@ https://youtu.be/W8Rcg6lYPcU
 
                                       Fig 1.7 Rangoli making robot
    
-This is a rangoli making robot which draws rangoli on the floor. The list of components used are Arduino uno, H-bridge L298,2200mAh battery, caster wheel, robot mount,2 dc motors,1 servo motor and wheels.
-
-http://iedprojects2015.blogspot.com/2015/03/rangoli-making-robot.html
+This is a rangoli making robot which draws rangoli on the floor. The list of components used are Arduino uno, H-bridge L298,2200mAh battery, caster wheel, robot mount,2 dc motors,1 servo motor and wheels. [8]
 
 https://www.youtube.com/watch?v=W8Rcg6lYPcU
 
@@ -106,9 +100,9 @@ https://www.youtube.com/watch?v=f0ASGn7V-E8
                                       Fig 1.8 
 
 This is a drawing machine, when drawing on a web, the drawing will be sent to x-y plotter to re-draw it on bigger screen. When a finger touches to the drawing area in webpage, the x-y coordinate of touching point is sent to Arduino. After scaling the coordinate, Arduino will move two step motors to locate the pen to that coordinate. During moving period, Arduino continuously send trajectory of the pen to web app, the web app draw the trajectory on the canvas.
-The source code includes two parts: Arduino code and web user interface code. The components used are Arduino UNO and Genuino UNO, PHPoC WIFI shield 2 for Arduino, PHPoC stepper motor controller, and make block x-y plotter.
+The source code includes two parts: Arduino code and web user interface code. The components used are Arduino UNO and Genuino UNO, PHPoC WIFI shield 2 for Arduino, PHPoC stepper motor controller, and make block x-y plotter. [9]
 
-https://create.arduino.cc/projecthub/iot_lover/arduino-drawing-via-web-using-step-motor-controller-cb5f33?ref=search&ref_id=rangoli%20drawing%20robot&offset=35
+
 
 https://youtu.be/5lK5fJWGqd0
 
@@ -282,6 +276,17 @@ sl.no|Components|Cost(Rs.)|
 [3]https://en.m.wikipedia.org/wiki/3D_printing
 
 [4]http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html 
+
+[5]https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
+
+[6]https://www.instructables.com/id/Drawing-Robot/
+
+[7]https://www.instructables.com/id/DFRobot-Turtle-Robot/
+
+[8]http://iedprojects2015.blogspot.com/2015/03/rangoli-making-robot.html
+
+[9]https://create.arduino.cc/projecthub/iot_lover/arduino-drawing-via-web-using-step-motor-controller-cb5f33?ref=search&ref_id=rangoli%20drawing%20robot&offset=35
+
 
 [5]https://youtu.be/pk3Up3YNx2M
 
