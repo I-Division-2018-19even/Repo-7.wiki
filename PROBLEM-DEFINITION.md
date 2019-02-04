@@ -28,7 +28,7 @@ sl.no |Observation and from Lit.survey|requirements|
 2.|Based on the cost of competing products in the market|cost of the machine should not exceed Rs.4000||
 3.|Mobility of the machine is controlled | By the use of servo motors ||
 
-### Identifying clients objectives 
+### 1.1 Identifying clients objectives 
 
 sl.no|objectives|
 -----|----------|
@@ -37,7 +37,7 @@ sl.no|objectives|
 3.|Precision|
 4.|Multicolored|
 
-# 1.2 Prioritize the identified design objectives
+## 1.2 Prioritize the identified design objectives
 
 objectives|Automation|Mobility of machine|Precision|Multicolored|Score|
 ----------|-------|-------|-----|----|----|
