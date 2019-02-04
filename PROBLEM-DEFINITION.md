@@ -26,9 +26,9 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 9.| What should be the size of the machine? | 1.5 feet * 1.5 feet| |
 10.|What is the weight of the machine? | It should be maximum of 3  kg | |
 11.| What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
-12.| Do you need indicator to indicate the process of completion? | Yes | Establish functions |
-13.|Should the machine sense the obstacles? | Yes,by using sensors| |
-14.|How rangoli is drawn by the machine? | Based on the instructions in the arduino and design selected by the user,the agent moves accordingly and sprinkles rangoli| |
+12.|Should the machine sense the obstacles? | Yes,by using sensors| Establish functions |
+13.|How rangoli is drawn by the machine? | The design selected by the user is read by the machine, draws the rangoli accordingly| |
+14.|Do you need indicator to indicate the process of completion? | Yes | |
 
 ## Basic survey and customer interaction
 sl.no |Observation and from Lit.survey|requirements|
