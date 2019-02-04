@@ -1,16 +1,16 @@
 ## PROBLEM DEFINITION
 ### CASE STUDY
-### 1.NEED STATEMENT: 
+### 1.Need Statement: 
 **Rangoli Drawing 
                    Machine**
 
-### 2.DESIGNER: 
+### 2.Designer: 
 **Arpita Mattihal(908), 
             Gangaramm Lamani(936), 
             Apeksha Joshi(941) & 
             Baswaraj S Ghali(951)**
 
-### 3.CLIENT: 
+### 3.Client: 
 **Prof.Madhu Asundi**
 
 Sl.No | Questions such as | Answers |This question helps the designer to|
