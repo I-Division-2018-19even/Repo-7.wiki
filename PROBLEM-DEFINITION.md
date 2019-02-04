@@ -20,12 +20,12 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 6.| How much size the rangoli design should occupy? | 2 feet | |
 7.| How many colors of the rangoli are to be used? | Minimum 3 colors | |
 8.| What should be the size of the machine? | 1.5 * 1.5 feet| |
-10.|What is the weight of the machine? | It should be maximum of 3  kg | |
-11.| What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
-12.| Do you need indicator to indicate the process of completion? | Yes | Establish functions |
-13.| What are the other features expected in the machine? | It should be easy to use and the rangoli drawn at the end should be precise | |
-14.| What should be the role of the user? | The user should enter the rangoli design | |
-15.| How color of rangoli is changed(by sensor or user)? | By user | |
+9.|What is the weight of the machine? | It should be maximum of 3  kg | |
+10.| What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
+11.| Do you need indicator to indicate the process of completion? | Yes | Establish functions |
+12.| What are the other features expected in the machine? | It should be easy to use and the rangoli drawn at the end should be precise | |
+13.| What should be the role of the user? | The user should enter the rangoli design | |
+14.| How color of rangoli is changed(by sensor or user)? | By user | |
 
 ## Basic survey and customer interaction
 sl.no |Observation and from Lit.survey|requirements|
