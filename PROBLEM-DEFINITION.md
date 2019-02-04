@@ -37,7 +37,7 @@ sl.no|objectives|
 3.|Precision|
 4.|Multicolored|
 
-## 1.2 Prioritize the identified design objectives
+### 1.2 Prioritize the identified design objectives
 
 objectives|Automation|Mobility of machine|Precision|Multicolored|Score|
 ----------|-------|-------|-----|----|----|
@@ -73,6 +73,7 @@ Design a fully automated rangoli drawing machine of maximum weight 3 kg for rang
 
 ### 1.4 Identify Functions 
     * user friendly
+
     * Indication of process 
       completion
 
