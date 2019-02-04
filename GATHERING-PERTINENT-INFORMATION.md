@@ -268,8 +268,8 @@ Built in SMPS for 5V generation. [12]
 
 ![Fig.RAMBo Parts](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
 
-
-Fig. RAMBo Parts
+      
+     Fig. RAMBo Parts
 
 ## CALCULATE COST ESTIMATION FOR THE EXISTING SOLUTION:
 
