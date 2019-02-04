@@ -1,5 +1,15 @@
 ##  GATHERING PERTINENT INFORMATION 
 
+## NEED STATEMENT: Rangoli Drawing Machine
+
+## TEAM NUMBER:07
+
+## TEAM MEMBERS:
+1) Arpita Mattihal
+2) Gangaram Lamani
+3) Apeksha Joshi
+4) Baswaraj Ghali
+
 ## INTRODUCTION:
 Rangoli is the root of most profound sense of being  through craftsmanship in India. 
 Symmetry of the Rangoli brings unified consideration. Rangoli came into existence from two words Rang which means colour and Holi which implies festival of colours.
