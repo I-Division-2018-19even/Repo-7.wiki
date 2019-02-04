@@ -15,7 +15,7 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 1.| What type of mobility of the machine is expected?| It should be able to move on plane surface| Establish client's objectives|
 2.| What type of rangoli is expected at the end?| It should be precise | |
 3.| Should the machine draw multicolored rangoli? | Yes | |
-4.| What type of machine is expected(fully-automatic or semi-automatic)? |Fully-automatic |
+4.| What type of machine is expected? |automatic |
 5.| How many designs it should draw?| Minimum 4 designs |Identity constraints| 
 6.| How much size the rangoli design should occupy? | 2 feet | |
 7.| How many colors of the rangoli are to be used? | Minimum 3 colors | |
