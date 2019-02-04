@@ -19,16 +19,16 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 2.| What type of rangoli is expected at the end?| It should be precise | |
 3.| Should the machine draw multicolored rangoli? | Yes | |
 4.| What type of machine is expected? |automatic |
-5.| How many designs it should draw?| Minimum 4 designs |Identity constraints| 
-6.| How much size the rangoli design should occupy? | 2 feet * 2 feet | |
-7.| How many colors of the rangoli are to be used? | Minimum 3 colors | |
-8.| What should be the size of the machine? | 1.5 feet * 1.5 feet| |
-9.|What is the weight of the machine? | It should be maximum of 3  kg | |
-10.| What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
-11.| Do you need indicator to indicate the process of completion? | Yes | Establish functions |
-12.| What are the other features expected in the machine? | It should be easy to use and the rangoli drawn at the end should be precise | |
-13.| What should be the role of the user? | The user should enter the rangoli design | |
-14.| How color of rangoli is changed(by sensor or user)? | By user | |
+5.| What are the other features expected in the machine? | It should be user friendly| |
+6.| How many designs it should draw?| Minimum 4 designs |Identity constraints| 
+7.| How much size the rangoli design should occupy? | 2 feet * 2 feet | |
+8.| How many colors of the rangoli are to be used? | Minimum 3 colors | |
+9.| What should be the size of the machine? | 1.5 feet * 1.5 feet| |
+10.|What is the weight of the machine? | It should be maximum of 3  kg | |
+11.| What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
+12.| Do you need indicator to indicate the process of completion? | Yes | Establish functions |
+13.|Should the machine sense the obstacles? | Yes,by using sensors| |
+14.|How rangoli is drawn by the machine? | Based on the instructions in the arduino and design selected by the user,the agent moves accordingly and sprinkles rangoli| |
 
 ## Basic survey and customer interaction
 sl.no |Observation and from Lit.survey|requirements|
@@ -83,13 +83,12 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 
 ### 1.4 Identify Functions 
 
-
-1. user friendly
-2. Indication of process 
-      completion
-3. Role of the user
+1.Sensing the obstacles
+2.Drawing rangoli
+3.Indication of process 
+  completion
 
 ## Problem definition version 1.3
 
-A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be automatic with maximum weight 3 kg,which should have good mobility and the size of the machine should be 1.5 feet * 1.5 feet. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet * 2 feet. The rangoli design should be given by the user and the rangoli design at the end should be precised and multicolored. The machine must indicate the completion of rangoli drawing and it should be easy to use.
+A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be automatic with maximum weight 3 kg,which should have good mobility and the size of the machine should be 1.5 feet * 1.5 feet. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet * 2 feet.It should sense the obstacles,draw rangoli according to the design selected by the user and should indicate the process of completion.The rangoli design at the end should be precised and multicolored.
 
