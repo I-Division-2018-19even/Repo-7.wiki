@@ -217,7 +217,7 @@ SKETCHES:
 ![Sketch2](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
                                             Sketch 2
 
-The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.[5][6]
+The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.[10][11]
 
 ![Fig.XY Plotter](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png) 
 
@@ -247,7 +247,7 @@ Three independent power rails for flexible input power configurations
 Heated Bed, 15A 12-24V (version earlier than 1.1 limted to 14A 16V due to fuse rating, see Rambo development for hacks)
 Extruders and fans, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
 Motors, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
-Built in SMPS for 5V generation. [7]
+Built in SMPS for 5V generation. [12]
 
 ![Fig.RAMBo Parts](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
 
@@ -287,10 +287,9 @@ sl.no|Components|Cost(Rs.)|
 
 [9]https://create.arduino.cc/projecthub/iot_lover/arduino-drawing-via-web-using-step-motor-controller-cb5f33?ref=search&ref_id=rangoli%20drawing%20robot&offset=35
 
+[10]https://youtu.be/pk3Up3YNx2M
 
-[5]https://youtu.be/pk3Up3YNx2M
+[11]https://youtu.be/FGYeNkKrIi4
 
-[6]https://youtu.be/FGYeNkKrIi4
-
-[7]http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
+[12]http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/machine.html
 
