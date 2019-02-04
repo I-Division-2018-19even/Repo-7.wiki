@@ -52,7 +52,7 @@ Rangoli drawing machine is used to draw rangoli on surfaces. It is used to reduc
 
                                       Fig.1.5 CNC plotter
 
-This is an Arduino CNC plotter made from old DVD writers. It involves various from making the pieces of frame to uploading CNC code 
+This is an Arduino CNC plotter made from old DVD writers. It involves various steps from making the pieces of frame to uploading CNC code 
 The components used in making this machine are
 DVD writer (2x), Arduino Nano, L293D Motor Driver IC (2x), IC Base (2x), Micro Old Servo Motor, PCB Board, Male and Female Header Pin, Barrel Socket, Acrylic Sheet 3mm.
 
