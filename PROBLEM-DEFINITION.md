@@ -72,9 +72,13 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 ### 1.3 Identify constraints
 
 1. 4 designs
+
 2. Minimum 3 colors
+
 3. Size of the machine - 1.5 feet * 1.5 feet
+
 4. Size of the rangoli - 2 feet * 2 feet
+
 5. weight of the machine -max 3 kg
 
 ## Problem definition version 1.2
@@ -84,7 +88,9 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 ### 1.4 Identify Functions 
 
 1.Sensing the obstacles
+
 2.Drawing rangoli
+
 3.Indication of process 
   completion
 
