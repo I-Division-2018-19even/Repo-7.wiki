@@ -52,7 +52,7 @@ Mobility of machine|1|***|1|1|3|
 Precision|1|0|***|1|2|
 Multicolored|0|0|0|***|0|
 
-** Rank the objectives in order of decreasing value of importance and the list is **
+**Rank the objectives in order of decreasing value of importance and the list is**
 
  1.Mobility of machine
 
