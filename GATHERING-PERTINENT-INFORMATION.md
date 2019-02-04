@@ -18,7 +18,8 @@ This machine was designed by “John Isaac Hawkins” in 1803 which is very usef
     
 ![Fig.1.1.Autopen](https://geographicalimaginations.files.wordpress.com/2013/07/autopen.jpg)
 
-                                   Fig.1.1. Autopen
+                                   
+         Fig.1.1. Autopen
 
 
 2. Arduino CNC Drawing Machine:
@@ -26,7 +27,9 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 [2]
 
 ![Fig.1.2. Arduino CNC drawing machine](http://www.eyejayinstruments.com/axidraw/photos/axidraw_v3_t.jpg)
-                                  Fig.1.2. Arduino CNC drawing machine
+                                  
+     Fig.1.2. Arduino CNC drawing 
+               machine
 
 
 3. 3D Printing Machine:
@@ -34,7 +37,8 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 [3]
 
 ![fig.1.3.3D printing machine](https://www.3dhubs.com/s3fs-public/styles/printer_main_picture/public/form-2-printer-three-quarters-hart1.jpg?itok=evETzP4p)
-                                        Fig.1.3. 3D Printing Machine
+                                        
+    Fig.1.3. 3D Printing Machine
 
 
 4. Rangoli Drawing Machine:
@@ -74,7 +78,7 @@ https://youtu.be/Laz_4UWLW6Q
 
                                       Fig 1.6 Arduino drawing robot 
 
- The goals of this project include easy to build, easy to program, low cost. The electronics components include Arduino, geared V stepper, Darlington driver, half size breadboard, male-male jumpers, micro servo and some parts. The hardware components include O-ring, caster bearing, flat head screw. The mechanical components are ball bearing caster, chassis, wheels, stepper bracket, pen holder, pen collar. [6]
+ The goals of this project include easy to build, easy to program, low cost. The electronics components include Arduino, geared V stepper, Darlington driver, half size breadboard, male-male jumpers, micro servo and some parts. The hardware components include O-ring, caster bearing, flat head screw. The mechanical components are ball bearing caster, chassis, wheels, stepper bracket, pen holder, pen collar.
 This robot uses Arduino software. 
 
 https://www.instructables.com/id/DFRobot-Turtle-Robot/
