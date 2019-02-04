@@ -8,7 +8,7 @@
 1) Arpita Mattihal
 2) Gangaram Lamani
 3) Apeksha Joshi
-4) Baswaraj Ghali
+4) Baswaraj S Ghali
 
 ## INTRODUCTION:
 Rangoli is the root of most profound sense of being  through craftsmanship in India. 
