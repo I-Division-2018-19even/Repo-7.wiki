@@ -64,7 +64,7 @@ Multicolored|0|0|0|***|0|
 
 ## Problem definition version 1.1
 
-Design a fully automated rangoli drawing machine for rangoli competition which should have good mobility to move on plane surface. It should draw multicolored rangoli. The rangoli drawn should be precise.
+A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should have good mobility to move on plane surface. It should draw multicolored rangoli. The rangoli drawn should be precise and it should be fully automated.
 
 ### 1.3 Identify constraints
 
@@ -75,7 +75,7 @@ Design a fully automated rangoli drawing machine for rangoli competition which s
 
 ## Problem definition version 1.2
 
-Design a fully automated rangoli drawing machine of maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 feet.
+A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be fully automated with maximum weight 3 kg ,which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 feet.
 
 ### 1.4 Identify Functions 
 
@@ -86,5 +86,5 @@ Design a fully automated rangoli drawing machine of maximum weight 3 kg for rang
 
 ## Problem definition version 1.3
 
-A boy  wants to show his talent by drawning rangoli in an upcoming rangoli competition with a robot which should fully automated with maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet. The rangoli design should be given by the user and the rangoli design at the end should be precised and multicolored. The machine must indicate the completion of rangoli drawing and it should be easy to use.
+A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be fully automated with maximum weight 3 kg,which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet. The rangoli design should be given by the user and the rangoli design at the end should be precised and multicolored. The machine must indicate the completion of rangoli drawing and it should be easy to use.
 
