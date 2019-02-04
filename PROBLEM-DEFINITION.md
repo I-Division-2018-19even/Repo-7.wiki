@@ -83,6 +83,7 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 1. user friendly
 2. Indication of process 
       completion
+3. Role of the user
 
 ## Problem definition version 1.3
 
