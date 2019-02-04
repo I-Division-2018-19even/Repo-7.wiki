@@ -75,7 +75,7 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 
 ## Problem definition version 1.2
 
-A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be automatic with maximum weight 3 kg ,which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 feet.
+A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be automatic with maximum weight 3 kg ,which should have good mobility and the size of the machine should be 1.5 * 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 * 2 feet.
 
 ### 1.4 Identify Functions 
 
