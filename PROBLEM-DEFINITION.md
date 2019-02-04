@@ -27,7 +27,7 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 10.|What is the weight of the machine? | It should be maximum of 3  kg | |
 11.| What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
 12.|Should the machine sense the obstacles? | Yes,by using sensors| Establish functions |
-13.|How rangoli is drawn by the machine? | The design selected by the user is read by the machine, draws the rangoli accordingly| |
+13.|How rangoli is drawn by the machine? | The design is selected by the user and the machine draws the rangoli according to the design selected by the user| |
 14.|Do you need indicator to indicate the process of completion? | Yes | |
 
 ## Basic survey and customer interaction
