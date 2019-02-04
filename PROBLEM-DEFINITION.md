@@ -13,7 +13,7 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 5.| How many designs it should draw?| Minimum 4 designs |Identity constraints| 
 6.| How much size the rangoli design should occupy? | 2 feet | |
 7.| How many colors of the rangoli are to be used? | Minimum 3 colors | |
-8.| What should be the size of the machine? | 1.5 feet * 1.5 feet| |
+8.| What should be the size of the machine? | 1.5 * 1.5 feet| |
 10.|What is the weight of the machine? | It should be maximum of 3  kg | |
 11.| What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
 12.| Do you need indicator to indicate the process of completion? | Yes | Establish functions |
