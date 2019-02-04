@@ -58,7 +58,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 Design a fully automated rangoli drawing machine for rangoli competition which should have good mobility to move on plane surface. It should draw multicolored rangoli. The rangoli drawn should be precise.
 
-1.3 Identify constraints
+### 1.3 Identify constraints
 1. 4 designs
 2. Minimum 3 colors
 3. Size of the rangoli - 2 feet
@@ -67,6 +67,11 @@ Design a fully automated rangoli drawing machine for rangoli competition which s
 ## Problem definition version 1.2
 
 Design a fully automated rangoli drawing machine of maximum weight 3 kg for rangoli drawing competition which should have good mobility and the size of the machine should be 1.5 feet. The cost of the machine should not exceed Rs.4000. It should be able to draw minimum 4 rangoli designs, the rangoli should be drawn with minimum 3 colors and the rangoli design should be of 2 feet.
+
+### Identify Functions 
+    * user friendly
+    * Indication of process 
+      completion
 
 ## Problem definition version 1.3
 
