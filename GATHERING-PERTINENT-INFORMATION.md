@@ -47,7 +47,8 @@ The system is designed to perform traditional painting (drawing rangoli) using o
 [3]
 
 ![fig.1.3.3D printing machine](https://www.3dhubs.com/s3fs-public/styles/printer_main_picture/public/form-2-printer-three-quarters-hart1.jpg?itok=evETzP4p)
-                                        
+   
+                                     
     Fig.1.3. 3D Printing Machine
 
 
@@ -56,7 +57,10 @@ Rangoli drawing machine is used to draw rangoli on surfaces. It is used to reduc
 [4]
 
 ![Fig.1.4. Rangoli Drawing Machine](https://i.ytimg.com/vi/pk3Up3YNx2M/maxresdefault.jpg)
+
+
                                           Fig.1.4. Rangoli Drawing Machine
+
 
 ## DIY PROJECTS
 
@@ -217,21 +221,24 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
      Below is the 3D cad Model of the cycloid mechanism.
 
 ![Fig.3D CAD Model](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
+
                                           Fig.3D CAD Model
 
 SKETCHES:
 
 ![Sketch1](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
-                                            Sketch 1
+
+                                            Fig. Sketch 1
 
 ![Sketch2](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
-                                            Sketch 2
+
+                                            Fig. Sketch 2
 
 The Rangoli drawing machine is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangoli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.[10][11]
 
 ![Fig.XY Plotter](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png) 
 
-                                             Fig.XY Plotter
+                                             Fig. XY Plotter
 
 RAMBo Features
 Logic
@@ -261,7 +268,8 @@ Built in SMPS for 5V generation. [12]
 
 ![Fig.RAMBo Parts](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
 
-Fig.RAMBo Parts
+
+Fig. RAMBo Parts
 
 ## CALCULATE COST ESTIMATION FOR THE EXISTING SOLUTION:
 
