@@ -94,9 +94,9 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 
 2.Storage
 
-3.Design selection
+3.Pattern selection
 
-4.Drawing different designs of rangoli with different colors
+4.Drawing rangoli
 
 5.Indication of process 
   completion
