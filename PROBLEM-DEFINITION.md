@@ -26,12 +26,11 @@ Sl.No | Questions such as | Answers |This question helps the designer to|
 9.| What should be the size of the machine? | 1.5 feet * 1.5 feet| |
 10.|What is the weight of the machine? | It should be maximum of 3  kg | |
 11.|What should be the cost of the machine? | It shouldn't exceed Rs.4000 | |
-12.|Should the machine sense the obstacles? | Yes,by using sensors| Establish functions |
-13.|How rangoli is stored in the machine?| The rangoli is stored in the rangoli holder by the machine| |
-14.|Should the machine draw different designs of rangoli with different colors?| yes| |
-15.|Should the user select the design of the rangoli to be drawn?| Yes| |
-16.|What is the function of the machine? | The design is selected by the user and the machine draws the rangoli according to the design selected by the user| |
-17.|Do you need indicator to indicate the process of completion? | Yes | |
+12.|How rangoli is stored in the machine?| The rangoli is stored in the rangoli holder by the machine| Establish functions  |
+13.|Should the machine draw different designs of rangoli with different colors?| yes| |
+14.|Should the user select the design of the rangoli to be drawn?| Yes| |
+15.|What is the function of the machine? | The design is selected by the user and the machine draws the rangoli according to the design selected by the user| |
+16.|Do you need indicator to indicate the process of completion? | Yes | |
 
 ## Basic survey and customer interaction
 sl.no |Observation and from Lit.survey|requirements|
@@ -90,18 +89,16 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 
 ### 1.4 Identify Functions 
 
-1.Sensing the obstacles
+1.Storage
 
-2.Storage
+2.Pattern selection
 
-3.Pattern selection
+3.Drawing rangoli
 
-4.Drawing rangoli
-
-5.Indication of process 
+4.Indication of process 
   completion
 
 ## Problem definition version 1.3
 
-A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be automatic and user-friendly with maximum weight 3 kg,which should have good mobility and the size of the machine should be 1.5 feet * 1.5 feet. The rangoli drawn should be precise. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet * 2 feet. It should store the rangoli and it should sense the obstacles, draw different designs of rangoli and according to the design selected by the user. It should indicate the process of completion.The rangoli design at the end should be precise and multicolored.
+A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be automatic and user-friendly with maximum weight 3 kg,which should have good mobility and the size of the machine should be 1.5 feet * 1.5 feet. The rangoli drawn should be precise. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet * 2 feet. It should store the rangoli and draw different designs of rangoli and according to the design selected by the user. It should indicate the process of completion.The rangoli design at the end should be precise and multicolored.
 
