@@ -93,6 +93,7 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 1.Storage
 
 2.Pattern selection
+
 3.Color changing
 
 4.Drawing rangoli
