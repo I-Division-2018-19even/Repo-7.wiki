@@ -29,4 +29,6 @@ Off the machine | system stops |
 
 ## Glass box representation:
 
-  
+![glass box](https://user-images.githubusercontent.com/46916740/52461381-c4e4e480-2b94-11e9-81d3-e390ef1c8861.png)
+
+    Fig. Glass Box
