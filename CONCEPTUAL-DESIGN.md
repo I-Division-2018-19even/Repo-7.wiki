@@ -41,20 +41,19 @@ sl.no|User action|System behaviour|
 sl.no.|User action|System behaviour|
 ---|---|--|
 1.|Gives rangoli powder to store|Holds rangoli in the container of the machine |
-2.|Gives instruction to draw|Rangoli powder is released by small amount as per the design selected|
 
 ## 3.Pattern selection
 slno.|User action|System behaviour|
 --|--|--|
 1.|Selection of the pattern to be drawn|Analyses the pattern
   | | | Verify's the pattern with prestored design|
-2.| |Starts drawing according to pattern selected|
+  | | |Starts drawing according to pattern selected|
 
 ## 4. Drawing rangoli and indication of process completion
 sl.no|User action|System behaviour|
 ---|---|---|
-1.|Gives instruction to draw|Rangoli powder is released by small amount as per the design selected|
-2.| |System indicates the process completion|
+1.|Gives instruction to draw|Draws rangoli according to the instruction given by the user|
+  | | |System indicates the process completion via light or buzz|
  
 ## Glass box representation:
 
