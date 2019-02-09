@@ -18,17 +18,6 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 
 4. Drawing rangoli and indication of process completion
 
-## User Interaction- System Behaviour Table:
-
-User action | system behavior|
------------ |----------------|
-Switch on the button | system starts |
-Enters design | system reads the design |
- | | it stores the design |              
- | | it starts drawing rangoli using the instructions given |              
- | | after drawing ,the machine indicates the process of completion |
-Off the machine | system stops |
-
 ## 1.Movement
 sl.no|User action|System behaviour|
 ---|---|--|
