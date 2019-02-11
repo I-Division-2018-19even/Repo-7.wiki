@@ -15,7 +15,7 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 
 3. Pattern selection
 
-4. color changing.
+4. Color changing.
 
 4. Drawing rangoli and indication of process completion
 
@@ -39,7 +39,14 @@ slno.|User action|System behaviour|
   | | | Verify's the pattern with prestored design|
   | | |Starts drawing according to pattern selected|
 
-## 4. Drawing rangoli and indication of process completion
+## 4.Color changing
+sl.no.|User action|System behaviour|
+--|--|--|
+1.|Selection of rangoli color|Reads the color|
+ | | |Verify the color with prestored color|
+ | | |Starts drawing according to color selected|
+
+## 5. Drawing rangoli and indication of process completion
 sl.no|User action|System behaviour|
 ---|---|---|
 1.|Gives instruction to draw|Draws rangoli according to the instruction given by the user|
