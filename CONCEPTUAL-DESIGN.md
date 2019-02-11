@@ -54,7 +54,7 @@ sl.no|User action|System behaviour|
  
 ## Glass box representation:
 
-
+![glass box](https://user-images.githubusercontent.com/46916740/52461381-c4e4e480-2b94-11e9-81d3-e390ef1c8861.png)
 
     Fig. Glass Box
 
@@ -62,7 +62,7 @@ sl.no|User action|System behaviour|
 
 Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 ----|---|----|----|---|
-1.Movement|Wheel|Rolling|Scrolling|Rods|
+1.Movement|Wheel ![hg](https://www.robotshop.com/media/files/images2/4-wheels-scout-platform-robot-kit-desc2.jpg) |Rolling|Scrolling|Rods|
 2.Storing rangoli powder|Funnel|Box|cone|pen||
 3.Pattern selection|Button|Voice command|Joystick|Via mobile app|
 4.Color Changing|By user|Via mobile app|Button|voice command|
