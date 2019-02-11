@@ -35,7 +35,7 @@ sl.no.|User action|System behaviour|
 ## 3.Pattern selection
 slno.|User action|System behaviour|
 --|--|--|
-1.|Selection of the pattern to be drawn|Analyses the pattern
+1.|Selection of the pattern to be drawn|Reads the pattern
   | | | Verify's the pattern with prestored design|
   | | |Starts drawing according to pattern selected|
 
