@@ -3,7 +3,7 @@ A boy  wants to show his talent by drawing rangoli in an upcoming rangoli compet
 
 ## List the input and output of the system and represent black box model:
 
-![black box](https://user-images.githubusercontent.com/46916740/52460530-c8766c80-2b90-11e9-8a04-905c7ad0f93e.png)
+![black box](https://user-images.githubusercontent.com/46927669/52560108-451d7b00-2e1d-11e9-9efb-c4ace8872222.png)
 
       Fig. Black box representation
 
