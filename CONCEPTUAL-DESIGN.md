@@ -55,10 +55,10 @@ sl.no|User action|System behaviour|
 
 Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 ----|---|----|----|---|
-1.Movement|Wheel|Rolling|Scrolling|Rods||
-2.Storing rangoli powder|Funnel|Box|cone|pen|
-3.Pattern selection|User draws|Selecting the prestored design|
-4.Color Changing|by user| change design along with colors via button|Button|
+1.Movement|Wheel|Rolling|Scrolling|Rods|
+2.Storing rangoli powder|Funnel|Box|cone|pen||
+3.Pattern selection|Button|Voice command|Joystick|Via mobile app|
+4.Color Changing|By user|Via mobile app|Button|voice command|
 5.Indication of process completion|Light|Sound|Vibration|
 
 
