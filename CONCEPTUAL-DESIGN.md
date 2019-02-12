@@ -60,13 +60,13 @@ sl.no|User action|System behaviour|
 
 ## Morphological Chart:
 
-Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-----|---|----|----|---|
-1.Movement|Wheel|Rolling|Linkage|Rods(XY Plotter)|
-2.Storing rangoli powder|Funnel|Box|cone|pen|
-3.Pattern selection|Button|Voice command|Joystick|Via mobile app|
-4.Color Changing|By user|Via mobile app|Button|voice command|
-5.Indication of process completion|Light|Sound|Vibration|Mobile notification|
+sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
+---|---|----|----|----|---|
+1.|Movement|Wheel|Rolling|Linkage|Rods(XY Plotter)|
+2.|Storing rangoli powder|Funnel|Box|cone|pen|
+3.|Pattern selection|Button|Joystick|Voice command|Via mobile app|
+4.|Color Changing|By user|Button|Via mobile app|voice command|
+5.|Indication of process completion|Light|Sound|Vibration|Mobile notification|
 
 ## Conceptual Designs:
 
