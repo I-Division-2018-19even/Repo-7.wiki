@@ -21,7 +21,9 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 
 ### 2.Design Idea 2:
 
+![design2.](https://user-images.githubusercontent.com/46916740/52635673-82067200-2ef0-11e9-80b7-7b7e38a9f6bb.jpg)
 
+    Fig.  Design 2
 
 
 
