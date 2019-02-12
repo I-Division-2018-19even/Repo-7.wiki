@@ -10,3 +10,18 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 ## Conceptual Designs:
 ### 1.Design Idea 1:
 
+![design1](https://user-images.githubusercontent.com/46916740/52634269-cb54c280-2eec-11e9-80ab-0f27259bcbf2.jpg)
+
+    Fig. Design 1
+
+* Movement - Wheels
+* Storage - Funnels
+* Color changing of rangoli - By user
+* Indication of process completion - Light
+
+### 2.Design Idea 2:
+
+
+
+
+
