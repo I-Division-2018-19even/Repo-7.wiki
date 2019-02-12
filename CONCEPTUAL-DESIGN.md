@@ -77,7 +77,7 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 
 * Movement - Wheels
 * Storage - Funnels
-* Color changing of rangoli - By user
+* Changing rangoli color - By user
 * Indication of process completion - Light
 
 ### 2.Design Idea 2:
@@ -86,5 +86,11 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 
     Fig.  Design 2
 
+* Movement - Rods(XY-plotter)
+* Storage - Pen
+* Changing rangoli color - By user
+
+
+### 3.Design Idea 3:
 
 
