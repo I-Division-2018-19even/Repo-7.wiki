@@ -62,9 +62,9 @@ sl.no|User action|System behaviour|
 
 sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 ---|---|----|----|----|---|
-1.|Movement|Wheel|Rolling|Linkage|Rods(XY Plotter)|
+1.|Movement|Wheel|Rolling|Linkage|Slider(XY Plotter)|
 2.|Storing rangoli powder|Funnel|Box|cone|pen|
-3.|Pattern selection|Button|Joystick|Voice command|Via mobile app|
+3.|Pattern selection|Button|By user|Voice command|Via mobile app|
 4.|Color Changing|By user|Button|Via mobile app|voice command|
 5.|Indication of process completion|Light|Sound|Vibration|Mobile notification|
 
@@ -87,7 +87,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
                                                   Fig. Design 2
 
-* Movement - Rods(XY-plotter)
+* Movement - Slider(XY-plotter)
 * Storage - Pen
 * Changing rangoli color - By user
 
@@ -100,8 +100,8 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 * Movement - Linkage 
 * Storage - Pen
-* Changing rangoli color - 
-* Indication of process completion -
+* Changing pattern -By user 
+* Indication of process completion -light
 
 ### Design Idea 4:
                                               
@@ -111,5 +111,5 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 * Movement - Roller
 * Storage - Cone
-* Changing rangoli color -
-* Indication of process completion -
+* Changing rangoli color -By button/mobile app
+* Indication of process completion -sound
