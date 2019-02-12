@@ -1,10 +1,12 @@
-Problem definition
+
 Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 ----|---|----|----|---|
-1.Movement|Wheel|Rolling|Linkage|Sliding||
+1.Movement|Wheel|Rolling|Linkage|Rods(XY Plotter)|
 2.Storing rangoli powder|Funnel|Box|cone|pen|
-3.Pattern selection|User draws|Selecting the prestored design||||
-4.Color Changing|by user| voice command|Button|||
-5.Indication of process completion|Light|Sound|Vibration|||
+3.Pattern selection|Button|Voice command|Joystick|Via mobile app|
+4.Color Changing|By user|Via mobile app|Button|voice command|
+5.Indication of process completion|Light|Sound|Vibration|Mobile notification|
 
+## Conceptual Designs:
+### 1.Design Idea 1:
 
