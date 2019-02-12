@@ -74,7 +74,7 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 
 ![design1](https://user-images.githubusercontent.com/46916740/52634269-cb54c280-2eec-11e9-80ab-0f27259bcbf2.jpg)
 
-    Fig. Design 1
+                                                  Fig. Design 1
 
 * Movement - Wheels
 * Storage - Funnels
@@ -85,7 +85,7 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 
 ![design2.](https://user-images.githubusercontent.com/46916740/52635673-82067200-2ef0-11e9-80b7-7b7e38a9f6bb.jpg)
 
-    Fig.  Design 2
+                                                  Fig. Design 2
 
 * Movement - Rods(XY-plotter)
 * Storage - Pen
@@ -96,7 +96,7 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 
 ![design3](https://user-images.githubusercontent.com/46927669/52650134-a887d580-2f0f-11e9-9cf4-e5095ee99b35.jpg)
 
-    Fig. Design 3
+                                                  Fig. Design 3
 
 * Movement - Linkage 
 * Storage - Pen
