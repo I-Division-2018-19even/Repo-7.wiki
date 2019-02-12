@@ -1,4 +1,4 @@
-## PROBLEM DEFINITON
+![design4](https://user-images.githubusercontent.com/46927669/52654661-7c248700-2f18-11e9-9e85-d2106bd75bc6.jpg)## PROBLEM DEFINITON
 A boy  wants to show his talent by drawing rangoli in an upcoming rangoli competition with a robot which should be automatic and user-friendly with maximum weight 3 kg,which should have good mobility and the size of the machine should be 1.5 feet * 1.5 feet. The rangoli drawn should be precise. The cost of the machine must not exceed Rs.4000. The machine should draw minimum 4 rangoli designs. The rangoli design should occupy size of 2 feet * 2 feet. It should store the rangoli and draw different designs of rangoli and according to the design selected by the user. It should indicate the process of completion.The rangoli design at the end should be precise and multicolored.
 
 ## List the input and output of the system and represent black box model:
@@ -104,3 +104,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 * Indication of process completion -
 
 ### Design Idea 4:
+
+![design4](https://user-images.githubusercontent.com/46927669/52654661-7c248700-2f18-11e9-9e85-d2106bd75bc6.jpg)
+
+                                                    Fig. Design 4
