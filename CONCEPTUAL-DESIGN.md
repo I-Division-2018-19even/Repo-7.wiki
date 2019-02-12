@@ -93,4 +93,4 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 
 ### 3.Design Idea 3:
 
-
+![design3](https://user-images.githubusercontent.com/46927669/52650134-a887d580-2f0f-11e9-9cf4-e5095ee99b35.jpg)
