@@ -104,7 +104,4 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 * Indication of process completion -
 
 ### Design Idea 4:
-
-![design4](https://user-images.githubusercontent.com/46927669/52654661-7c248700-2f18-11e9-9e85-d2106bd75bc6.jpg)
-
-                                                    Fig. Design 4
+                                              
