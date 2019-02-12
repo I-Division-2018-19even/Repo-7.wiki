@@ -108,3 +108,8 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 ![concept4](https://user-images.githubusercontent.com/46927669/52655305-df62e900-2f19-11e9-91da-e16b1834ef86.jpg)
 
                                            Fig. Design 4
+
+* Movement - Roller
+* Storage - Cone
+* Changing rangoli color -
+* Indication of process completion -
