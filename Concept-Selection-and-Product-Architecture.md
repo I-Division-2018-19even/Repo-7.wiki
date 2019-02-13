@@ -13,11 +13,11 @@ Ease of use|5|
 
 Objectives|Weightage|Design Idea-1|Design Idea-2|Design Idea-3|Design Idea-4|
 ----|-----|---|-----|-----|-------|
-precision|8|++|Datum|0||
-multicolored|6|0|Datum|0||
-automation|4|0|Datum|++||
-mobility|5|0|Datum|0||
-Ease of use|5|++|Datum|+||
+precision|8|++|Datum|0|0|
+multicolored|6|0|Datum|0|0|
+automation|4|0|Datum|++|+|
+mobility|5|0|Datum|0|++|
+Ease of use|5|++|Datum|+|-|
 +Score||||||
 -Score||||||
 Total||||||
