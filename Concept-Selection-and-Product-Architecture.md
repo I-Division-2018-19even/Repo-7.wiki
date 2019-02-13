@@ -18,9 +18,9 @@ multicolored|6|0|Datum|0|0|
 automation|4|0|Datum|++|+|
 mobility|5|0|Datum|0|++|
 Ease of use|5|++|Datum|+|-|
-+Score||||||
--Score||||||
-Total||||||
++Score||26|0|13|14|
+-Score|||||5|
+Total||26||13|9|
 
 The Best concept selected is 
 ## Justification of PUGH Chart
