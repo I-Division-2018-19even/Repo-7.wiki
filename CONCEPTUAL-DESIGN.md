@@ -98,6 +98,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 * Movement - Slider(XY-plotter)
 * Storage - Pen
+* Patter selection - Mobile app 
 * Changing rangoli color - By user
 
 
@@ -109,7 +110,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 * Movement - Linkage 
 * Storage - Pen
-* Changing pattern -By user 
+* Pattern selection - By user 
 * Indication of process completion -light
 
 ### Design Idea 4:
