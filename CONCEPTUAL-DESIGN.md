@@ -55,7 +55,7 @@ sl.no|User action|System behaviour|
 
 ## FUNCTIONAL TREE 
 
-![ft](https://user-images.githubusercontent.com/46927669/52683712-b1a59080-2f69-11e9-9a27-1661790a5589.jpg)
+![ft](https://user-images.githubusercontent.com/46927669/52684654-fa127d80-2f6c-11e9-8d62-ad432b9271ff.png)
 
 
                              Fig. Functional tree
