@@ -103,7 +103,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 3:
 
-![design3](https://user-images.githubusercontent.com/46927669/52650134-a887d580-2f0f-11e9-9cf4-e5095ee99b35.jpg)
+
 
                                                   Fig. Design 3
 
