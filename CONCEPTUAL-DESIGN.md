@@ -51,6 +51,14 @@ sl.no|User action|System behaviour|
 ---|---|---|
 1.|Gives instruction to draw|Draws rangoli according to the instruction given by the user|
   | | |System indicates the process completion via light or buzz|
+
+
+## FUNCTIONAL TREE 
+
+![ft](https://user-images.githubusercontent.com/46927669/52683712-b1a59080-2f69-11e9-9a27-1661790a5589.jpg)
+
+
+                             Fig. Functional tree
  
 ## Glass box representation:
 
