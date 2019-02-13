@@ -120,5 +120,5 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 * Movement - Roller
 * Storage - Cone
-* Changing rangoli color -By button/mobile app
+* Changing rangoli color -By button
 * Indication of process completion -sound
