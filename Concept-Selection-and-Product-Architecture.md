@@ -6,6 +6,8 @@ Precision|8|
 multicolored|6|
 automation|4|
 mobility|5|
+Ease of use|5|
+
 
 ## PUGH Chart
 
@@ -15,6 +17,7 @@ precision|8|||||
 multicolored|6|||||
 automation|4|||||
 mobility|5|||||
+Ease of use|5|||||
 +Score||||||
 -Score||||||
 Total||||||
@@ -27,18 +30,22 @@ Design Idea No.|Objective|given score|justification|
 ||multicolored|||
 ||automation|||
 ||mobility|||
+||Ease of use|||
 2.|precision|||
 ||multicolored|||
 ||automation|||
 ||mobility|||
+||Ease of use|||
 3.|precision|||
 ||multicolored|||
 ||automation|||
 ||mobility|||
+||Ease of use|||
 4.|precision|||
 ||multicolored|||
 ||automation|||
 ||mobility|||
+||Ease of use|||
 
 ### The selected design is
 
