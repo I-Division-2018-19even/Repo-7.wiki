@@ -80,7 +80,8 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 1:
 
-![design1](https://user-images.githubusercontent.com/46916740/52634269-cb54c280-2eec-11e9-80ab-0f27259bcbf2.jpg)
+![D1](https://user-images.githubusercontent.com/46927669/52685054-54600e00-2f6e-11e9-9a3d-e591965a72c9.jpg)
+
 
                                                   Fig. Design 1
 
@@ -91,7 +92,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 2:
 
-![design2.](https://user-images.githubusercontent.com/46916740/52635673-82067200-2ef0-11e9-80b7-7b7e38a9f6bb.jpg)
+
 
                                                   Fig. Design 2
 
