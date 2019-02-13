@@ -19,8 +19,8 @@ automation|4|0|Datum|++|+|
 mobility|5|0|Datum|0|++|
 Ease of use|5|++|Datum|+|-|
 +Score||26|0|13|14|
--Score|||||5|
-Total||26||13|9|
+-Score||0|0|0|5|
+Total||26|0|13|9|
 
 The Best concept selected is 
 ## Justification of PUGH Chart
