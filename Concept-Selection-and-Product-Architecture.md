@@ -1,0 +1,48 @@
+## Weights assigned to prioritized objectives
+
+Objectives|Weightage|
+-----|-------------|
+Precision|8|
+multicolored|6|
+automation|4|
+mobility|5|
+
+## PUGH Chart
+
+Objectives|Weightage|Design Idea-1|Design Idea-2|Design Idea-3|Design Idea-4|
+----|-----|---|-----|-----|-------|
+precision|8|||||
+multicolored|6|||||
+automation|4|||||
+mobility|5|||||
++Score||||||
+-Score||||||
+Total||||||
+
+The Best concept selected is 
+## Justification of PUGH Chart
+Design Idea No.|Objective|given score|justification|
+----|----|---|------|
+1.|precision|||
+||multicolored|||
+||automation|||
+||mobility|||
+2.|precision|||
+||multicolored|||
+||automation|||
+||mobility|||
+3.|precision|||
+||multicolored|||
+||automation|||
+||mobility|||
+4.|precision|||
+||multicolored|||
+||automation|||
+||mobility|||
+
+### The selected design is
+
+
+
+
+
