@@ -71,8 +71,8 @@ sl.no|User action|System behaviour|
 sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 ---|---|----|----|----|---|
 1.|Movement|Wheel|Rolling|Linkage|Slider(XY Plotter)|
-2.|Storing rangoli powder|Funnel|Box|cone|pen|
-3.|Pattern selection|Button|By user|Voice command|Via mobile app|
+2.|Storing rangoli powder|Funnel|Cylinder|cone|pen|
+3.|Pattern selection|Button|By user|Through plates | Designed rollers|
 4.|Color Changing|By user|Button|Via mobile app|voice command|
 5.|Indication of process completion|Light|Sound|Vibration|Mobile notification|
 
