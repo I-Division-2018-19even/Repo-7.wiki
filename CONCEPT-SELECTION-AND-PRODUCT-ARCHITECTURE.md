@@ -45,3 +45,6 @@ Design Idea No.|Objective|given score|justification|
 ||automation|++|In design idea 2 there is a need of interaction between machine and the user to change color while drawing|
 ||mobility|++|Design idea 4 is mobile whereas design idea 2 is static|
 ||Ease of use|+|Design idea 4 is smaller in size and is portable|
+
+
+## From PUGH chart the selected design is - Design Idea 4
