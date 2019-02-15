@@ -87,7 +87,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
                                                   Fig. Design 1
 
 * Movement - Wheels
-* Storage - Funnels
+* Storage - Cone
 * Changing rangoli color - By user
 * Indication of process completion - Light
 
@@ -123,6 +123,6 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
                                            Fig. Design 4
 
 * Movement - Roller
-* Storage - Cone
+* Storage - Cylinder
 * Changing rangoli color -By button
 * Indication of process completion -sound
