@@ -17,10 +17,10 @@ precision|8|0|Datum|0|0|
 multicolored|6|0|Datum|0|0|
 automation|4|+|Datum|+|++|
 mobility|5|0|Datum|0|++|
-Ease of use|5|+|Datum|+|+|
-+Score||9|0|9|23|
+Ease of use|5|+|Datum|++|+|
++Score||9|0|14|23|
 -Score||0|0|0|0|
-Total||9|0|9|23|
+Total||9|0|14|23|
 
 ## Justification of PUGH Chart
 Design Idea No.|Objective|given score|justification|
