@@ -90,7 +90,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 2:
 
-
+![C2](https://user-images.githubusercontent.com/46927669/52846465-b025c500-312f-11e9-8cbe-2421b2f7b5da.jpg)
 
 
                                                   Fig. Design 2
