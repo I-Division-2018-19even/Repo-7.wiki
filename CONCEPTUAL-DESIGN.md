@@ -79,7 +79,6 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 ## Conceptual Designs:
 
 ### Design Idea 1:
-![A1](https://user-images.githubusercontent.com/46927669/52845215-8a4af100-312c-11e9-8a5b-be094e93d1a5.jpg)
 
 
                                                   Fig. Design 1
@@ -91,7 +90,6 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 2:
 
-![A2](https://user-images.githubusercontent.com/46927669/52845465-31c82380-312d-11e9-800a-a0dff9b043ad.jpg)
 
 
 
@@ -105,7 +103,6 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 3:
 
-![A3](https://user-images.githubusercontent.com/46927669/52845673-adc26b80-312d-11e9-8420-63051a9558f7.jpg)
 
 
                                                   Fig. Design 3
@@ -116,8 +113,8 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 * Indication of process completion -light
 
 ### Design Idea 4:
-                                              
-![A4](https://user-images.githubusercontent.com/46927669/52845760-ea8e6280-312d-11e9-8b7d-eb2f0fe369c4.jpg)
+
+
 
                                            Fig. Design 4
 
