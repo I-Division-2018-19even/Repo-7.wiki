@@ -22,7 +22,6 @@ Ease of use|5|++|Datum|+|-|
 -Score||0|0|0|5|
 Total||26|0|13|9|
 
-The Best concept selected is 
 ## Justification of PUGH Chart
 Design Idea No.|Objective|given score|justification|
 ----|----|---|------|
@@ -47,4 +46,4 @@ Design Idea No.|Objective|given score|justification|
 ||mobility|++|Because the rollers are used for movement, the design idea is mobile|
 ||Ease of use|-|Because there is no need to move the design idea 2, it is more ease to use|
 
-### The selected design is
+## Selected design - Design Idea 1
