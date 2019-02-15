@@ -105,7 +105,8 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 3:
 
-![D3](https://user-images.githubusercontent.com/46927669/52685191-e8ca7080-2f6e-11e9-9b4f-fa012fca63e2.jpg)
+![A3](https://user-images.githubusercontent.com/46927669/52845673-adc26b80-312d-11e9-8420-63051a9558f7.jpg)
+
 
                                                   Fig. Design 3
 
