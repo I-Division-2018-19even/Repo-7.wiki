@@ -80,6 +80,8 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 1:
 
+![C1](https://user-images.githubusercontent.com/46927669/52846418-8e2c4280-312f-11e9-8f7b-37da3ad633f4.jpg)
+
 
                                                   Fig. Design 1
 
