@@ -61,7 +61,7 @@ sl.no|User action|System behaviour|
  
 ## Glass box representation:
 
-![gbb](https://user-images.githubusercontent.com/46927669/52847074-3ee71180-3131-11e9-91cd-4012c31c48eb.png)
+![gbbb](https://user-images.githubusercontent.com/46927669/52897360-8fc23d00-31f9-11e9-9c1f-76282553a981.png)
 
 
     Fig. Glass Box
