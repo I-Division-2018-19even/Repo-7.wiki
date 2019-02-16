@@ -2,7 +2,7 @@ Sl.no | Sub System name |
 ------|------------------
 1     | Storage System |
 2     | Drawing system |
-3     | Design System  |
+3     | Sensing System  |
 4     | indication System  |
 
 
