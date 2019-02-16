@@ -6,3 +6,14 @@ Sl.no | Sub System name |
 4     | Storage system  |
 5     | Indicator system  |
 6     | Drawing system  |
+
+
+                ### Sub System 1
+  | | Sub system 2 | Sub system 3 | Sub system 4 |
+-------------------|--------------|--------------|--------------|
+Energy Interaction |              |              |              |
+Data Interaction   |              |              |              |
+Material Interaction |            |              |              |
+Spatial Interaction |             |              |              |
+
+
