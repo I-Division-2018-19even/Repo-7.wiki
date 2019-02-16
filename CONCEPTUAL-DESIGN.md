@@ -61,10 +61,11 @@ sl.no|User action|System behaviour|
  
 ## Glass box representation:
 
-![gbbb](https://user-images.githubusercontent.com/46927669/52897360-8fc23d00-31f9-11e9-9c1f-76282553a981.png)
+![gbbb](https://user-images.githubusercontent.com/46927669/52900630-328cb280-321e-11e9-8702-5c543bb4d57b.png)
 
 
-    Fig. Glass Box
+
+                            Fig. Glass Box
 
 ## Morphological Chart:
 
