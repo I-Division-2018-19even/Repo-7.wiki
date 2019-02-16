@@ -8,12 +8,36 @@ Sl.no | Sub System name |
 6     | Drawing system  |
 
 
-                ### Sub System 1
+ ### Sub System 1
+
   | | Sub system 2 | Sub system 3 | Sub system 4 |
 -------------------|--------------|--------------|--------------|
 Energy Interaction |              |              |              |
 Data Interaction   |              |              |              |
 Material Interaction |            |              |              |
 Spatial Interaction |             |              |              |
+
+### Sub system 2
+
+ | | Sub system 2 | Sub system 3 | Sub system 4 |
+-------------------|--------------|--------------|--------------|
+Energy Interaction |              |              |              |
+Data Interaction   |              |              |              |
+Material Interaction |            |              |              |
+Spatial Interaction |             |              |              |
+
+
+
+### Sub system 3
+
+ | | Sub system 1 | Sub system 2 | Sub system 4 |
+-------------------|--------------|--------------|--------------|
+Energy Interaction |              |              |              |
+Data Interaction   |              |              |              |
+Material Interaction |            |              |              |
+Spatial Interaction |             |              |              |
+
+ 
+
 
 
