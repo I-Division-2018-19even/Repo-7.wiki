@@ -10,10 +10,10 @@ Sl.no | Sub System name |
 
   | | Sub system 2 | Sub system 3 | Sub system 4 |
 -------------------|--------------|--------------|--------------|
-Energy Interaction |              |              |              |
-Data Interaction   |              |              |              |
-Material Interaction |            |              |              |
-Spatial Interaction |             |              |              |
+Energy Interaction |       1      |              |              |
+Data Interaction   |       1      |              |              |
+Material Interaction |     1      |              |              |
+Spatial Interaction |      1      |              |              |
 
 ### Sub system 2
 
