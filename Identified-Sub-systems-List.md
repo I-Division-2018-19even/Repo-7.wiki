@@ -18,7 +18,7 @@ Explanation
 1. Between subsystem 1 (storage system) and subsystem 2 (drawing system):
 * There is a flow of electrical energy
 * There is flow of rangoli powder between storage and drawing sub systems
-* There is movement of roller(which itself has the rangoli stored) to draw rangoli
+* There is movement of roller(which itself has the rangoli powder stored) to draw rangoli
 
 2. Between subsystem 1(storage system) and subsystem 3(sensing system):
 * When the storage system(i.e. rangoli container) gets empty, it is sensed by the sensor and indicated to the user
@@ -36,7 +36,7 @@ Explanation:
 1. Between subsystem 2(drawing system) and subsystem 1(storage system):
 * There is a flow of electrical energy
 * There is flow of rangoli powder between storage and drawing sub systems
-* There is movement of roller(which itself has the rangoli stored) to draw rangoli
+* There is movement of roller(which itself has the rangoli powder stored) to draw rangoli
 
 2. Between subsystem 2(drawing system) and subsystem 3(sensing system):
 * When the drawing is completed, it is sensed by the sensor and indicated to the user
