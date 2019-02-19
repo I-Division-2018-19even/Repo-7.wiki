@@ -117,7 +117,7 @@ sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 
 ### Design Idea 4:
 
-
+![dd4](https://user-images.githubusercontent.com/46927669/53039061-40536980-34a4-11e9-9775-3b1817c54514.jpg)
 
                                            Fig. Design 4
 
