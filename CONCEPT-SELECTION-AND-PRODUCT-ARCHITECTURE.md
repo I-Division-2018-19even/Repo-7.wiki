@@ -51,7 +51,7 @@ Design Idea No.|Objective|given score|justification|
 
 ## Clustering of glassbox into Sub systems
 
-![cluster](https://user-images.githubusercontent.com/46927669/52900630-328cb280-321e-11e9-8702-5c543bb4d57b.png)
+![cluster](https://user-images.githubusercontent.com/46927669/53037628-b2c24a80-34a0-11e9-9e6f-d32fdba1bdc6.png)
 
 
 
