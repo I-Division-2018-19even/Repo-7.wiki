@@ -49,6 +49,9 @@ Design Idea No.|Objective|given score|justification|
 
 ## From PUGH chart the selected design is-Design Idea 4
 
+
+![SD](https://user-images.githubusercontent.com/46927669/53039061-40536980-34a4-11e9-9775-3b1817c54514.jpg)
+
 ## Clustering of glassbox into Sub systems
 
 ![cluster](https://user-images.githubusercontent.com/46927669/53037628-b2c24a80-34a0-11e9-9e6f-d32fdba1bdc6.png)
