@@ -47,7 +47,7 @@ Design Idea No.|Objective|given score|justification|
 ||Ease of use|+|Design idea 4 is smaller in size and is portable|
 
 
-## From PUGH chart the selected design is - Design Idea 4
+## From PUGH chart the selected design is-Design Idea 4
 
 ## Clustering of glassbox into Sub systems
 
