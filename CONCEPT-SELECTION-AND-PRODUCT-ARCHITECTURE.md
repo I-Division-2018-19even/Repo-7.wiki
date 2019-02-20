@@ -65,10 +65,10 @@ Design Idea No.|Objective|given score|justification|
 
 ### Identified List of subsystems
 
-SL.NO|SUBSYSTEMS|
-----|---|
-1.|Storage system|
-2.|Drawing System|
+SL.NO|SUBSYSTEMS|Name|
+----|---|--|
+1.|Storage system|Basavaraj and Gangaram|
+2.|Drawing System|Arpita and Apeksha|
 
 
  ### Sub System 1 (storage system)
