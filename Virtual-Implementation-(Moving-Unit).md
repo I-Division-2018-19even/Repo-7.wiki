@@ -4,4 +4,4 @@
 
 ### FLOW CHART
 
-![FC](https://user-images.githubusercontent.com/46927669/54027254-de467400-41c6-11e9-9825-b8fb4803b90d.png)
+### 3D MODEL
