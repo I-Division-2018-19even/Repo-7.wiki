@@ -7,7 +7,7 @@
 
 ### BILL OF MATERIALS
 
-![](![Screenshot (14)](https://user-images.githubusercontent.com/46927669/54521008-05076600-4990-11e9-95a9-57b111b36d6e.png))
+![Screenshot (14)](https://user-images.githubusercontent.com/46927669/54521008-05076600-4990-11e9-95a9-57b111b36d6e.png)
 
 ### 3D MODEL
 
