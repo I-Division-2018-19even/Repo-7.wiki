@@ -9,3 +9,7 @@
 ### Bill of materials
 
 ![bm](https://user-images.githubusercontent.com/46927669/54512441-35dca080-497a-11e9-8c98-0fc96921d6be.png)
+
+### 3D MODEL
+
+![d3D](https://user-images.githubusercontent.com/46929810/54518970-7db7f380-498b-11e9-90ae-d7af7e726334.png)
