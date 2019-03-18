@@ -1,8 +1,6 @@
 ### CIRCUIT DIAGRAM
 
-
 ![CM](https://user-images.githubusercontent.com/46927669/54514930-6d028000-49)
-
 
 ### FLOW CHART
 
