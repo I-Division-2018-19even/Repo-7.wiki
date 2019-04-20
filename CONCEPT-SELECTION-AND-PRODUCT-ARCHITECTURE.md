@@ -67,13 +67,13 @@ Design Idea No.|Objective|given score|justification|
 
 SL.NO|SUBSYSTEMS|Name|
 ----|---|--|
-1.|Storage system|Basavaraj and Gangaram|
-2.|Drawing System|Arpita and Apeksha|
+1.|Drawing system|Basavaraj and Gangaram|
+2.|moving System|Arpita and Apeksha|
 
 
- ### Sub System 1 (storage system)
+ ### Sub System 1 (Drawing system)
 
-  | | Sub system 2 (drawing system) | 
+  | | Sub system 2 (moving system) | 
 -------------------|--------------|
 Energy Interaction |1|
 Data Interaction  |0|
@@ -81,14 +81,14 @@ Material Interaction |1|
 Spatial Interaction |1|
 
  ## Explanation
-### Between subsystem 1 (storage system) and subsystem 2 (drawing system):
+### Between subsystem 1 (Drawing system) and subsystem 2 (moving system):
 * There is a flow of electrical energy
 * There is flow of rangoli powder between storage and drawing sub systems
 * There is movement of roller(which itself has the rangoli powder stored) to draw rangoli
 
-### Sub system 2 (drawing system)
+### Sub system 2 (Moving system)
 
- | | Sub system 1 (storage system) | 
+ | | Sub system 1 (Drawing system) | 
 --|--|
 Energy Interaction |1|
 Data Interaction   |0|
@@ -96,7 +96,7 @@ Material Interaction |1|
 Spatial Interaction |1|
 
 ## Explanation:
-### Between subsystem 2(drawing system) and subsystem 1(storage system):
+### Between subsystem 2(Moving system) and subsystem 1(drawing system):
 * There is a flow of electrical energy
 * There is flow of rangoli powder between storage and drawing sub systems
 * There is movement of roller(which itself has the rangoli powder stored) to draw rangoli
