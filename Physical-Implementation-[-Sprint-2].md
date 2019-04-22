@@ -23,10 +23,15 @@ Spatial Interaction |1|
 
 ### Program
 #include <Servo.h>
+
 Servo servo1;
+
 Servo servo2;
+
 int pos1=0;
+
 int pos2=90;
+
 
 void setup() 
 {
