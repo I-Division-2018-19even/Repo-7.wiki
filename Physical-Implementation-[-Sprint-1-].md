@@ -90,9 +90,9 @@ else if(t=='d')
    servo1.write(pos1);
 
     servo2.write(pos2);      
-        
-    delay(30); 
-  
+
+    delay(30);
+ 
     pos1--;
 
     pos2++;
@@ -102,6 +102,9 @@ else if(t=='d')
 }
   
 }
+### Built Subsystem
+
+![s1](https://user-images.githubusercontent.com/46927669/56500311-e9abef80-6527-11e9-818e-7d1164bfde5e.jpg)
 
 
 
