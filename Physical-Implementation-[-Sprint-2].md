@@ -21,7 +21,7 @@ Spatial Interaction |1|
 * There is flow of rangoli powder between storage and drawing sub systems
 * There is movement of roller(which itself has the rangoli powder stored) to draw rangoli
 
-### Program
+## Program:
 #include <Servo.h>
 
 Servo servo1;
@@ -203,3 +203,6 @@ else if(Y==LOW)
 }
 
 }
+## Built Subsystem:
+
+![s2](https://user-images.githubusercontent.com/46927669/56500593-23312a80-6529-11e9-975f-7c0a50844bba.jpg)
