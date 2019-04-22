@@ -1,6 +1,6 @@
 ## Sprint 2 - Moving unit 
 ### Functionality Test plan (Template)
-### Date of testing :5/04/2019 	
+### Date of testing : 05/04/2019 	
 
 Functions|Planned inputs for the function|Test procedure for checking function|Expected outputs for the function |Actual outputs after testing |Pass or Fail|
 ------|------------------------------|-------------------------------|--------------|----------|-----|  
