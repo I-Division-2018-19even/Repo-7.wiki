@@ -3,7 +3,9 @@
 
 Part | Off-the shelf part or custom-made or hand crafted part| Type of Material | Fabrication process needed |Approximate time needed for fabrication|
 ------|------------------------------|-------------------------------|--------------|----------| 
-1.|||||
+1.|Rangoli designed rollers |steel|--|--|
+2.|Arm|Acrylic sheet|Laser cutting|--|
+3.|Stepper motor fixing part(D's)|Acrylic sheet|Laser cutting|--|
 
 ## Interaction aspect details after building (Template)
 ### Sub System 1 (Drawing system)
