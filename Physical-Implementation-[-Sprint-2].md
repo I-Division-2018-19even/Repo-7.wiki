@@ -3,7 +3,7 @@
 
 Part | Off-the shelf part or custom-made or hand crafted part| Type of Material | Fabrication process needed |Approximate time needed for fabrication|
 ------|------------------------------|-------------------------------|--------------|----------| 
-1.|||||
+1.|Housing of all electronic components|Acrylic sheet |Laser cutting|10min|
 
 ## Interaction aspect details after building (Template)
 ### Sub system 2 (Moving system)
