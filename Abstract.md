@@ -1,1 +1,0 @@
-Rangoli drawing machine
